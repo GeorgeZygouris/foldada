@@ -6,6 +6,7 @@ enum BuiltInCollection {
     static let styles = [
         "Cut Paper", "Daydream", "Black Flag", "Moonlight", "Headlines", "Cabaret", "Blueprint", "Herbarium", "Airmail",
         "Engraving", "Matchbox", "Tintype", "Merz", "Enamel", "Big Heads",
+        "Linocut", "Tarot", "Voyage",
     ]
 
     static let wallpapers = section("Wallpapers", title: String(localized: "Wallpapers"))
@@ -129,6 +130,38 @@ enum BuiltInCollection {
         StudioSet("Toy Shop", folders: "Matchbox", files: "Big Heads", wallpapers: [
             "Toy Shop Window", "Fortune Machine", "Circus of Nothing", "Game Without Winners",
             "Paper Dolls",
+        ]),
+        StudioSet("Travel Bureau", folders: "Voyage", files: "Voyage", wallpapers: [
+            "Visit Yesterday", "Nowhere Express", "Ski the Stairs", "Lighthouse Eye",
+            "Comet Timetable", "Airship Excursion",
+        ]),
+        StudioSet("Fortune Tellers", folders: "Tarot", files: "Tarot", wallpapers: [
+            "Major Nonsense", "Palm Reading", "Wheel of Perhaps", "Star Map",
+            "Fortune Machine", "The Moon", "Cards of Chance",
+        ]),
+        StudioSet("Street Prints", folders: "Linocut", files: "Linocut", wallpapers: [
+            "Machines on Strike", "Birds Without Borders", "Library for Everyone", "Garden Takes the Square",
+            "Free Press", "Bread and Roses",
+        ]),
+        StudioSet("Observatory", folders: "Tarot", files: "Voyage", wallpapers: [
+            "Star Map", "Planet Repair Shop", "Comet Timetable", "Call from the Moon",
+            "Juggler of Worlds", "Rocket in the Eye",
+        ]),
+        StudioSet("Paper Zoo", folders: "Voyage", files: "Big Heads", wallpapers: [
+            "Animal Registry", "Long-Distance Giraffe", "Flamingo Umbrellas", "Cat Quartet",
+            "Birds Without Borders", "Elephant Tonight",
+        ]),
+        StudioSet("Midnight Kitchen", folders: "Enamel", files: "Linocut", wallpapers: [
+            "Supper for Clocks", "Recipe for Rain", "Tea for Nobody", "Egg at Dawn",
+            "Corner Shop",
+        ]),
+        StudioSet("Strange Rooms", folders: "Daydream", files: "Tarot", wallpapers: [
+            "Room with Weather", "Drawers of the Sea", "Call from the Moon", "Library for Everyone",
+            "Moon in Bed", "Door for Nobody",
+        ]),
+        StudioSet("Small Orchestra", folders: "Linocut", files: "Merz", wallpapers: [
+            "Cat Quartet", "Hammer Symphony", "Noise Orchestra", "Gramophone Garden",
+            "Piano Pier",
         ]),
     ]
 
