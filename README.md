@@ -21,7 +21,7 @@ The app is available in English and Greek, with a light and a dark appearance.
 
 | Wallpaper Studio | Icon Editor |
 | --- | --- |
-| ![A wallpaper framed in Wallpaper Studio](docs/images/wallpaper-studio.png) | ![A folder icon in the Icon Editor](docs/images/icon-editor.png) |
+| ![The Visit Yesterday wallpaper in Wallpaper Studio](docs/images/wallpaper-studio.png) | ![A Linocut folder icon in the Icon Editor](docs/images/icon-editor.png) |
 
 ## The collection
 
@@ -37,15 +37,15 @@ The icons come in eighteen styles: Cut Paper, Daydream, Black Flag, Moonlight, H
 
 A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
 
-![The Faces of Dada set with twelve portraits of Dada artists and matching folders](docs/images/set.png)
+![The Fortune Tellers set with seven wallpapers and folders in the Tarot style](docs/images/set.png)
 
 Click a design to see it large, go to the next one with the arrow keys, and click again for its full size.
 
-![The Hannah Höch wallpaper open in the library preview](docs/images/preview.png)
+![The Nowhere Express wallpaper open in the library preview](docs/images/preview.png)
 
 The whole collection can be browsed by kind and style.
 
-![Folder icons in the Enamel style, filtered in the Foldada Collection](docs/images/collection.png)
+![Folder icons in the Voyage style, filtered in the Foldada Collection](docs/images/collection.png)
 
 Every picture is newly drawn for Foldada. The [asset register](docs/ASSET_REGISTER.md) lists the historical works that inspired them.
 
