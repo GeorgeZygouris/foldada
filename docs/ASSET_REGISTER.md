@@ -18,12 +18,12 @@ Six more wallpapers were generated from code written for Foldada with Claude on 
 
 | Assets | Count | Location | Origin | License |
 | --- | ---: | --- | --- | --- |
-| Wallpapers | 181 | `Foldada/Collection/Wallpapers` | Drawn by `design/collection/wallpapers.mjs`, `more-wallpapers.mjs`, `late-wallpapers.mjs`, `last-wallpapers.mjs`, `readme-collage.mjs`, `vintage-wallpapers.mjs`, `dada-portraits.mjs`, `dada-works.mjs` and `dream-wallpapers.mjs` | MIT |
+| Wallpapers | 205 | `Foldada/Collection/Wallpapers` | Drawn by `design/collection/wallpapers.mjs`, `more-wallpapers.mjs`, `late-wallpapers.mjs`, `last-wallpapers.mjs`, `readme-collage.mjs`, `vintage-wallpapers.mjs`, `dada-portraits.mjs`, `dada-works.mjs`, `dream-wallpapers.mjs` and `chaos-wallpapers.mjs` | MIT |
 | Folder icons | 80 | `Foldada/Collection/Folders` | Drawn by `design/collection/icons.mjs` | MIT |
 | File type icons | 20 | `Foldada/Collection/Files` | Drawn by `design/collection/icons.mjs` | MIT |
-| Icons in seventeen more styles | 1,700 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
+| Icons in twenty more styles | 2,000 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
 
-These 1,981 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is the middle of the wallpaper Eyes Open. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
+These 2,305 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is the middle of the wallpaper Eyes Open. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
 
 The wallpapers in `vintage-wallpapers.mjs`, the old shop scenes in `dada-works.mjs` and the styles Engraving, Matchbox, Tintype and Enamel follow the general look of printed paper from about 1860 to 1930, such as cabinet cards, matchbox labels, circus bills, remedy bottles, seed packets and banknote engraving. They copy no particular item. All names, brands and texts on them are invented, apart from the café name Le Chat Noir and common slogans.
 
@@ -86,6 +86,8 @@ The wallpapers in `vintage-wallpapers.mjs`, the old shop scenes in `dada-works.m
 | Other wallpapers and icons | Dada collage and typography in general | Cut letters, torn newsprint, gears, clocks, eyes and pointing hands |
 
 The wallpapers in `dream-wallpapers.mjs` and the styles Linocut, Tarot and Voyage use general forms: block prints cut with a gouge, tarot trumps with an arch and a number, star charts, palmistry charts, railway timetables and travel posters of the 1920s and 1930s. They copy no particular print, deck or poster. All titles, places and card names were written for Foldada, apart from common tarot and calendar words.
+
+The wallpapers in `chaos-wallpapers.mjs` and the styles Chaos, Keyhole and Contraption use general ideas of Dada and Surrealism: chance arrangements, sound poetry, overprinting, protest against war and borders, dream landscapes and absurd machines. They copy no particular work, and every title, word and machine was invented for Foldada, apart from common Dada words.
 
 The twelve portraits show historical people as stylized collages. The faces are built by code from the same simple shapes with different hair, clothes and objects, and none was traced or copied from a photograph. Texts on them are short captions, invented lines and words by Ball. They are not presented as quotations, except for the statement by Tzara named in the table.
 

@@ -7,6 +7,7 @@ enum BuiltInCollection {
         "Cut Paper", "Daydream", "Black Flag", "Moonlight", "Headlines", "Cabaret", "Blueprint", "Herbarium", "Airmail",
         "Engraving", "Matchbox", "Tintype", "Merz", "Enamel", "Big Heads",
         "Linocut", "Tarot", "Voyage",
+        "Chaos", "Keyhole", "Contraption",
     ]
 
     static let wallpapers = section("Wallpapers", title: String(localized: "Wallpapers"))
@@ -162,6 +163,38 @@ enum BuiltInCollection {
         StudioSet("Small Orchestra", folders: "Linocut", files: "Merz", wallpapers: [
             "Cat Quartet", "Hammer Symphony", "Noise Orchestra", "Gramophone Garden",
             "Piano Pier",
+        ]),
+        StudioSet("Beautiful Disorder", folders: "Chaos", files: "Chaos", wallpapers: [
+            "Manifesto Whirlpool", "Order and Its Crumbs", "Chance Did It", "Time in Pieces",
+            "Noise in Red and Black", "The City Shouts",
+        ]),
+        StudioSet("Against War", folders: "Linocut", files: "Chaos", wallpapers: [
+            "Louder Than Cannons", "Medals for Nothing", "Borders Cut to Pieces", "Birds Without Borders",
+            "Broken Chain",
+        ]),
+        StudioSet("Useless Machines", folders: "Contraption", files: "Contraption", wallpapers: [
+            "Machine for Buttering Clouds", "Automatic Politeness", "Thinking Device", "Medals for Nothing",
+            "Bicycle for Standing Still", "Museum of Useless Things",
+        ]),
+        StudioSet("Behind the Keyhole", folders: "Keyhole", files: "Keyhole", wallpapers: [
+            "Desert of Keyholes", "Stairs into the Eye", "Coat with a Sky Inside", "The Sea Wears a Suit",
+            "The Moon Hatches", "Orchard of Hands",
+        ]),
+        StudioSet("Logic on Holiday", folders: "Contraption", files: "Keyhole", wallpapers: [
+            "Logic Falls Downstairs", "Thinking Device", "Time in Pieces", "Order and Its Crumbs",
+            "Major Nonsense",
+        ]),
+        StudioSet("Vote for Nobody", folders: "Black Flag", files: "Contraption", wallpapers: [
+            "A Vote for Nobody", "Payable in Soup", "The Crowd Is a Wave", "Automatic Politeness",
+            "Machines on Strike",
+        ]),
+        StudioSet("Dream Harvest", folders: "Daydream", files: "Keyhole", wallpapers: [
+            "Orchard of Hands", "The Moon Hatches", "The Sea Wears a Suit", "Drawers of the Sea",
+            "Room with Weather",
+        ]),
+        StudioSet("Noise Poem", folders: "Chaos", files: "Merz", wallpapers: [
+            "Noise in Red and Black", "Louder Than Cannons", "Manifesto Whirlpool", "The City Shouts",
+            "Sound Poem", "Hammer Symphony",
         ]),
     ]
 

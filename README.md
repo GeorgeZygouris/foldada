@@ -10,8 +10,8 @@ Foldada turns your own images into folder icons, file icons and wallpapers on th
 
 - **Folder and file icons.** Frame an image and put it on one item or many. You can also give each item its own icon in one step.
 - **Wallpapers.** Crop an image to your display, hide the notch behind a black bar, make small images clearer and set the result as your wallpaper.
-- **Ready-made collection.** Start with 181 wallpapers and 1,800 folder and file type icons in eighteen styles, drawn from Dada, surreal and anarchist imagery and old printed paper.
-- **Suggested sets.** Thirty-nine sets pair wallpapers with matching icons. Use a whole set, or only one wallpaper, only the folders or only the file icons from it.
+- **Ready-made collection.** Start with 205 wallpapers and 2,100 folder and file type icons in twenty-one styles, drawn from Dada, surreal and anarchist imagery and old printed paper.
+- **Suggested sets.** Forty-seven sets pair wallpapers with matching icons. Use a whole set, or only one wallpaper, only the folders or only the file icons from it.
 - **Unify Look.** Give a whole folder one style by file type. Items that already have their own icon stay as they are.
 - **Library.** Choose a folder of images and browse it as thumbnails. Open any design at its full size and move to the next one with the arrow keys. Your files stay where they are.
 - **Undo.** Return an item to its original icon or go back to the previous wallpaper, also after closing the app.
@@ -25,15 +25,17 @@ The app is available in English and Greek, with a light and a dark appearance.
 
 ## The collection
 
-Three things meet in every picture, held together by Dada humor.
+Dada began in Zurich in 1916, in the middle of a war that everyone called reasonable. Its artists answered with nonsense, chance, noise and laughter, and mocked war, borders, authority and serious art. The collection follows them. Three things meet in it, held together by Dada humor.
 
 - **Anarchism:** black flags, black cats, broken chains, shared bread and no masters.
 - **Surrealism:** eyes that watch the sky, stairs to nowhere and a bed that sails at night.
 - **Collage:** torn newspapers, ransom letters, tickets, stamps and scissors.
 
-The icons come in eighteen styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium, Airmail, Engraving, Matchbox, Tintype, Merz, Enamel, Big Heads, Linocut, Tarot and Voyage. Each has 80 folders and 20 file types.
+Some pictures are pure disorder with a reason behind it, such as a map cut to pieces or logic falling downstairs. Others are machines that refuse to be useful.
 
-![The same icons in all eighteen styles](docs/images/styles.png)
+The icons come in twenty-one styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium, Airmail, Engraving, Matchbox, Tintype, Merz, Enamel, Big Heads, Linocut, Tarot, Voyage, Chaos, Keyhole and Contraption. Each has 80 folders and 20 file types.
+
+![The same icons in all twenty-one styles](docs/images/styles.png)
 
 A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
 
