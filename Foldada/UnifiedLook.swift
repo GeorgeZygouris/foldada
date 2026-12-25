@@ -69,6 +69,19 @@ enum LookCategory: String, CaseIterable, Identifiable, Sendable {
     }
 }
 
+/// The part of a set that is put on a folder's contents.
+enum LookPart: Sendable {
+    case everything, folders, files
+
+    func includes(_ category: LookCategory) -> Bool {
+        switch self {
+        case .everything: true
+        case .folders: category == .folder
+        case .files: category != .folder
+        }
+    }
+}
+
 struct LookItem: Sendable {
     let url: URL
     /// The chosen folder that gives access to the item.

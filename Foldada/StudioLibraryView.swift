@@ -116,17 +116,22 @@ struct StudioLibraryView: View {
         /// Items that each receive their own image.
         case separateItems
         /// Folders whose contents receive the icons of a set by kind.
-        case unifiedLook(StudioSet)
+        case unifiedLook(StudioSet, LookPart)
     }
 
     private enum Source: String {
         case sets, collection, folder
     }
 
+    private enum Kind {
+        case all, wallpapers, folders, files
+    }
+
     private struct LookFolders: Identifiable {
         let id = UUID()
         let urls: [URL]
         let set: StudioSet
+        let part: LookPart
     }
 
     let open: (URL, StudioDesign) -> Void
@@ -137,6 +142,9 @@ struct StudioLibraryView: View {
     @State private var finderSheet: FinderIconSheet.Content?
     @State private var lookFolders: LookFolders?
     @State private var openedSet: StudioSet?
+    @State private var kind = Kind.all
+    /// The only icon style shown in the collection, or nothing for all of them.
+    @State private var style: String?
     @AppStorage("LibrarySource") private var source = Source.sets
 
     var body: some View {
@@ -155,7 +163,7 @@ struct StudioLibraryView: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
-                Button("Unify Look…") { select(.unifiedLook(currentSet)) }
+                Button("Unify Look…") { select(.unifiedLook(currentSet, .everything)) }
                     .help("Give a whole folder one style, by file type")
             }
             ToolbarItem(placement: .primaryAction) {
@@ -194,9 +202,9 @@ struct StudioLibraryView: View {
                 } catch {
                     model.error = error.localizedDescription
                 }
-            case .unifiedLook(let set):
+            case .unifiedLook(let set, let part):
                 do {
-                    lookFolders = LookFolders(urls: try selection.get(), set: set)
+                    lookFolders = LookFolders(urls: try selection.get(), set: set, part: part)
                 } catch {
                     model.error = error.localizedDescription
                 }
@@ -210,7 +218,7 @@ struct StudioLibraryView: View {
             }
         }
         .sheet(item: $finderSheet) { FinderIconSheet(content: $0) }
-        .sheet(item: $lookFolders) { UnifyLookSheet(folders: $0.urls, library: model, set: $0.set) }
+        .sheet(item: $lookFolders) { UnifyLookSheet(folders: $0.urls, library: model, set: $0.set, part: $0.part) }
         .task { await model.refresh() }
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
             Task { await model.refresh() }
@@ -234,7 +242,7 @@ struct StudioLibraryView: View {
                     setGrid
                 }
             } else if source == .collection {
-                grid(BuiltInCollection.sections)
+                collection
             } else if model.folder != nil, !model.contents.sections.isEmpty {
                 grid(model.contents.sections)
             } else if model.loading {
@@ -273,7 +281,7 @@ struct StudioLibraryView: View {
                 Button { openedSet = nil } label: { Label("All Sets", systemImage: "chevron.backward") }
                 Text(verbatim: set.name).font(.title3.weight(.semibold))
                 Spacer()
-                Button("Apply Icons…") { select(.unifiedLook(set)) }
+                Button("Apply Icons…") { select(.unifiedLook(set, .everything)) }
                     .buttonStyle(.borderedProminent)
                     .help("Give a whole folder the icons of this set")
             }
@@ -282,6 +290,67 @@ struct StudioLibraryView: View {
             Divider()
             grid(set.sections)
         }
+    }
+
+    private var collection: some View {
+        VStack(spacing: 0) {
+            HStack(spacing: 14) {
+                Picker("Show", selection: $kind) {
+                    Text("All").tag(Kind.all)
+                    Text("Wallpapers").tag(Kind.wallpapers)
+                    Text("Folders").tag(Kind.folders)
+                    Text("File Types").tag(Kind.files)
+                }
+                .pickerStyle(.segmented)
+                .labelsHidden()
+                .fixedSize()
+                Spacer()
+                Picker("Style", selection: $style) {
+                    Text("All Styles").tag(String?.none)
+                    Divider()
+                    ForEach(BuiltInCollection.styles, id: \.self) { Text(verbatim: $0).tag(Optional($0)) }
+                }
+                .fixedSize()
+                .disabled(kind == .wallpapers)
+            }
+            .padding(.horizontal, 18)
+            .padding(.bottom, 10)
+            Divider()
+            grid(collectionSections)
+                // A new filter starts at the top.
+                .id([String(describing: kind), style ?? ""])
+        }
+    }
+
+    private var collectionSections: [LibrarySection] {
+        BuiltInCollection.sections.filter { section in
+            guard let look = BuiltInCollection.look(of: section) else {
+                return kind == .wallpapers || kind == .all && style == nil
+            }
+            guard style == nil || style == look.style else { return false }
+            return switch kind {
+            case .all: true
+            case .wallpapers: false
+            case .folders: look.part == .folders
+            case .files: look.part == .files
+            }
+        }
+    }
+
+    private func header(of section: LibrarySection) -> some View {
+        HStack {
+            Text(model.title(of: section)).font(.headline)
+            Spacer()
+            if let look = BuiltInCollection.look(of: section) {
+                Button(look.part == .folders ? "Apply to Folders…" : "Apply to Files…") {
+                    let set = (source == .sets ? openedSet : nil)
+                        ?? StudioSet(look.style, folders: look.style, files: look.style, wallpapers: [])
+                    select(.unifiedLook(set, look.part))
+                }
+                .help("Use only these icons, without the rest of the set")
+            }
+        }
+        .padding(.top, 8)
     }
 
     private func grid(_ sections: [LibrarySection]) -> some View {
@@ -295,9 +364,7 @@ struct StudioLibraryView: View {
                             }
                         }
                     } header: {
-                        Text(model.title(of: section))
-                            .font(.headline)
-                            .padding(.top, 8)
+                        header(of: section)
                     }
                 }
             }

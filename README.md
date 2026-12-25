@@ -10,8 +10,8 @@ Foldada turns your own images into folder icons, file icons and wallpapers on th
 
 - **Folder and file icons.** Frame an image and put it on one item or many. You can also give each item its own icon in one step.
 - **Wallpapers.** Crop an image to your display, hide the notch behind a black bar, make small images clearer and set the result as your wallpaper.
-- **Ready-made collection.** Start with 100 wallpapers and 900 folder and file type icons in nine styles, drawn from Dada, surreal and anarchist imagery.
-- **Suggested sets.** Sixteen sets pair wallpapers with matching icons. Open one, use its wallpaper and give a whole folder its icons.
+- **Ready-made collection.** Start with 125 wallpapers and 1,200 folder and file type icons in twelve styles, drawn from Dada, surreal and anarchist imagery and old printed paper.
+- **Suggested sets.** Twenty-two sets pair wallpapers with matching icons. Use a whole set, or only one wallpaper, only the folders or only the file icons from it.
 - **Unify Look.** Give a whole folder one style by file type. Items that already have their own icon stay as they are.
 - **Library.** Choose a folder of images and browse it as thumbnails. Your files stay where they are.
 - **Undo.** Return an item to its original icon or go back to the previous wallpaper, also after closing the app.
@@ -31,9 +31,9 @@ Three things meet in every picture, held together by Dada humor.
 - **Surrealism:** eyes that watch the sky, stairs to nowhere and a bed that sails at night.
 - **Collage:** torn newspapers, ransom letters, tickets, stamps and scissors.
 
-The icons come in nine styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium and Airmail. Each has 80 folders and 20 file types.
+The icons come in twelve styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium, Airmail, Engraving, Matchbox and Tintype. Each has 80 folders and 20 file types.
 
-![The same icons in all nine styles](docs/images/styles.png)
+![The same icons in all twelve styles](docs/images/styles.png)
 
 A set brings a style and its wallpapers together.
 

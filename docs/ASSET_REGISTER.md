@@ -18,12 +18,14 @@ Six more wallpapers were generated from code written for Foldada with Claude on 
 
 | Assets | Count | Location | Origin | License |
 | --- | ---: | --- | --- | --- |
-| Wallpapers | 100 | `Foldada/Collection/Wallpapers` | Drawn by `design/collection/wallpapers.mjs`, `more-wallpapers.mjs`, `late-wallpapers.mjs` and `last-wallpapers.mjs` | MIT |
+| Wallpapers | 125 | `Foldada/Collection/Wallpapers` | Drawn by `design/collection/wallpapers.mjs`, `more-wallpapers.mjs`, `late-wallpapers.mjs`, `last-wallpapers.mjs`, `readme-collage.mjs` and `vintage-wallpapers.mjs` | MIT |
 | Folder icons | 80 | `Foldada/Collection/Folders` | Drawn by `design/collection/icons.mjs` | MIT |
 | File type icons | 20 | `Foldada/Collection/Files` | Drawn by `design/collection/icons.mjs` | MIT |
-| Icons in eight more styles | 800 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
+| Icons in eleven more styles | 1,100 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
 
-These 1,000 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is drawn by `design/collection/readme-collage.mjs` and is also covered by the MIT License. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
+These 1,325 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is the middle of the wallpaper Eyes Open. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
+
+The wallpapers in `vintage-wallpapers.mjs` and the styles Engraving, Matchbox and Tintype follow the general look of printed paper from about 1860 to 1930, such as cabinet cards, matchbox labels, circus bills, remedy bottles, seed packets and banknote engraving. They copy no particular item. All names, brands and texts on them are invented, apart from the café name Le Chat Noir and common slogans.
 
 ### Dada works behind the collection
 

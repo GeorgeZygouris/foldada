@@ -4,12 +4,15 @@ import SwiftUI
 struct UnifyLookSheet: View {
     let folders: [URL]
     let library: LibraryModel
-    @State var set: StudioSet
 
     @Environment(\.dismiss) private var dismiss
     @State private var includesSubfolders = false
     @State private var matchesFolderNames = true
-    @State private var selected = Set(LookCategory.allCases.filter(\.isSelectedByDefault))
+    @State private var selected: Set<LookCategory>
+    /// The chosen set, or nothing once its styles are changed by hand.
+    @State private var set: StudioSet?
+    @State private var folderStyle: String
+    @State private var fileStyle: String
     /// Icons chosen by hand, which replace those of the set.
     @State private var chosen: [LookCategory: LibraryImage] = [:]
     @State private var choosingIcon: LookCategory?
@@ -32,9 +35,18 @@ struct UnifyLookSheet: View {
     @State private var failures: [String] = []
     @State private var error: String?
 
+    init(folders: [URL], library: LibraryModel, set: StudioSet, part: LookPart) {
+        self.folders = folders
+        self.library = library
+        _set = State(initialValue: BuiltInCollection.sets.contains(set) ? set : nil)
+        _folderStyle = State(initialValue: set.folderStyle)
+        _fileStyle = State(initialValue: set.fileStyle)
+        _selected = State(initialValue: Set(LookCategory.allCases.filter { $0.isSelectedByDefault && part.includes($0) }))
+    }
+
     private var icons: [LookCategory: LibraryImage] {
         Dictionary(uniqueKeysWithValues: LookCategory.allCases.compactMap { category in
-            (chosen[category] ?? set.icon(category.rawValue)).map { (category, $0) }
+            (chosen[category] ?? BuiltInCollection.icon(category.rawValue, style: category == .folder ? folderStyle : fileStyle)).map { (category, $0) }
         })
     }
 
@@ -85,10 +97,24 @@ struct UnifyLookSheet: View {
         Text("Everything inside the folder gets the icon of its kind. Items that already have their own icon stay as they are. You can undo this at any time.")
             .foregroundStyle(.secondary)
         Group {
-            Picker("Set", selection: $set) {
-                ForEach(BuiltInCollection.sets) { Text(verbatim: $0.name).tag($0) }
+            Picker("Set", selection: Binding(
+                get: { set },
+                set: { newSet in
+                    set = newSet
+                    if let newSet {
+                        folderStyle = newSet.folderStyle
+                        fileStyle = newSet.fileStyle
+                    }
+                }
+            )) {
+                if set == nil { Text("Custom").tag(StudioSet?.none) }
+                ForEach(BuiltInCollection.sets) { Text(verbatim: $0.name).tag(Optional($0)) }
             }
             .fixedSize()
+            HStack(spacing: 18) {
+                stylePicker("Folder Style", style: $folderStyle)
+                stylePicker("File Style", style: $fileStyle)
+            }
             Toggle("Include subfolders", isOn: $includesSubfolders)
             Toggle("Match folder icons to folder names", isOn: $matchesFolderNames)
         }
@@ -104,11 +130,25 @@ struct UnifyLookSheet: View {
         if !scanning { skipped }
     }
 
+    private func stylePicker(_ title: LocalizedStringKey, style: Binding<String>) -> some View {
+        Picker(title, selection: Binding(
+            get: { style.wrappedValue },
+            set: { newStyle in
+                guard newStyle != style.wrappedValue else { return }
+                style.wrappedValue = newStyle
+                set = nil
+            }
+        )) {
+            ForEach(BuiltInCollection.styles, id: \.self) { Text(verbatim: $0).tag($0) }
+        }
+        .fixedSize()
+    }
+
     /// Icons of the same kind come first, starting with the current set.
     private func sections(for category: LookCategory) -> [LibrarySection]? {
         guard let pickerSections else { return nil }
         let kind = category == .folder ? "Folders" : "Files"
-        let first = category == .folder ? BuiltInCollection.folders(in: set.folderStyle) : BuiltInCollection.files(in: set.fileStyle)
+        let first = category == .folder ? BuiltInCollection.folders(in: folderStyle) : BuiltInCollection.files(in: fileStyle)
         let others = BuiltInCollection.icons.filter { $0 != first }
         return [first].compactMap { $0 } + pickerSections.filter { $0.title == nil }
             + others.filter { $0.path.hasSuffix(kind) } + others.filter { !$0.path.hasSuffix(kind) }
@@ -251,7 +291,7 @@ struct UnifyLookSheet: View {
     }
 
     private func apply() {
-        let ready = ready, icons = icons, style = set.folderStyle
+        let ready = ready, icons = icons, style = folderStyle
         let batch = FinderIconBatch(id: UUID(), name: folders.map(\.lastPathComponent).formatted(.list(type: .and)))
         start(ready.count)
         Task {

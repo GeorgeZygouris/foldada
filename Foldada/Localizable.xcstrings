@@ -2872,6 +2872,96 @@
           }
         }
       }
+    },
+    "All" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όλα"
+          }
+        }
+      }
+    },
+    "Style" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στιλ"
+          }
+        }
+      }
+    },
+    "All Styles" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όλα τα στιλ"
+          }
+        }
+      }
+    },
+    "Custom" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δικός σου συνδυασμός"
+          }
+        }
+      }
+    },
+    "Folder Style" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στιλ φακέλων"
+          }
+        }
+      }
+    },
+    "File Style" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στιλ αρχείων"
+          }
+        }
+      }
+    },
+    "Apply to Folders…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογή σε φακέλους…"
+          }
+        }
+      }
+    },
+    "Apply to Files…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογή σε αρχεία…"
+          }
+        }
+      }
+    },
+    "Use only these icons, without the rest of the set" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρήση μόνο αυτών των εικονιδίων, χωρίς το υπόλοιπο σετ"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

@@ -3,7 +3,10 @@ import Foundation
 /// The wallpapers and icons that ship with Foldada.
 enum BuiltInCollection {
     /// Styles that each draw the same folders and file types.
-    static let styles = ["Cut Paper", "Daydream", "Black Flag", "Moonlight", "Headlines", "Cabaret", "Blueprint", "Herbarium", "Airmail"]
+    static let styles = [
+        "Cut Paper", "Daydream", "Black Flag", "Moonlight", "Headlines", "Cabaret", "Blueprint", "Herbarium", "Airmail",
+        "Engraving", "Matchbox", "Tintype",
+    ]
 
     static let wallpapers = section("Wallpapers", title: String(localized: "Wallpapers"))
     static let icons = styles.flatMap { [folders(in: $0), files(in: $0)] }.compactMap { $0 }
@@ -12,12 +15,12 @@ enum BuiltInCollection {
     static let sets: [StudioSet] = [
         StudioSet("Daydream", folders: "Daydream", files: "Daydream", wallpapers: [
             "Stairs to Nowhere", "Eye Balloon", "Kept Cloud", "Chance Meeting", "Fish Weather",
-            "Egg at Dawn", "House Leaving", "Open Cage", "Field of Eyes",
+            "Egg at Dawn", "House Leaving", "Open Cage", "Field of Eyes", "Eyes Open",
             "Balloon People", "Cacti in Love", "Umbrella Migration", "Not the End",
         ]),
         StudioSet("Black Flag", folders: "Black Flag", files: "Black Flag", wallpapers: [
             "Black Flag", "Black Cat", "No Masters", "Bread and Roses",
-            "Wooden Shoe", "Barricade", "Red Wedge", "Loud Silence",
+            "Wooden Shoe", "Barricade", "Red Wedge", "Loud Silence", "Eyes Open",
             "Broken Chain", "Mutual Aid", "Dandelion Uprising", "Free Press",
         ]),
         StudioSet("Moonlight", folders: "Moonlight", files: "Moonlight", wallpapers: [
@@ -34,7 +37,7 @@ enum BuiltInCollection {
             "Late Rabbit", "Skeleton Evening", "Ace of Nothing", "Not the End",
         ]),
         StudioSet("Cut Paper", folders: "Cut Paper", files: "Cut Paper", wallpapers: [
-            "Clock Head", "Dada Evening", "Airship Post", "Gramophone Garden", "Paper City", "And",
+            "Clock Head", "Dada Evening", "Airship Post", "Gramophone Garden", "Paper City", "And", "Eyes Open",
         ]),
         StudioSet("Machine Age", folders: "Cut Paper", files: "Headlines", wallpapers: [
             "Machine Portrait", "Train to Zero", "Love Parade", "Mechano", "Clockwork Fish",
@@ -70,10 +73,38 @@ enum BuiltInCollection {
         StudioSet("Sweet Nonsense", folders: "Cabaret", files: "Daydream", wallpapers: [
             "Holy Plumbing", "King Spiral", "Door for Nobody", "Sound Poem", "Turned Heads", "Maze for One",
         ]),
+        StudioSet("Old Photographs", folders: "Tintype", files: "Tintype", wallpapers: [
+            "Cabinet Card", "Stereo Card", "First of May", "Silent Picture", "Cabinet of Curiosities", "Magic Lantern",
+        ]),
+        StudioSet("Matchbox", folders: "Matchbox", files: "Matchbox", wallpapers: [
+            "Matchbox Wall", "Black Cat Tea", "Tonic Shelf", "Velocipede Club", "Seed Packets",
+        ]),
+        StudioSet("Engraver’s Desk", folders: "Engraving", files: "Engraving", wallpapers: [
+            "Phrenology of a Dream", "Map of Elsewhere", "No Masters Almanac", "Printers Case", "Telegrams",
+        ]),
+        StudioSet("Travelling Fair", folders: "Matchbox", files: "Tintype", wallpapers: [
+            "Circus of Nothing", "Cards of Chance", "Game Without Winners", "Paper Dolls",
+            "Waltz for One Shoe", "Magic Lantern",
+        ]),
+        StudioSet("Grand Tour", folders: "Airmail", files: "Engraving", wallpapers: [
+            "Luggage Labels", "Airship Excursion", "Map of Elsewhere", "Telegrams", "Postcard from the Moon",
+        ]),
+        StudioSet("First of May", folders: "Tintype", files: "Black Flag", wallpapers: [
+            "First of May", "Wanted Tomorrow", "No Masters Almanac", "Printers Case", "Velocipede Club", "Bread and Roses",
+        ]),
     ]
 
     static func folders(in style: String) -> LibrarySection? { styleSections[style]?.folders }
     static func files(in style: String) -> LibrarySection? { styleSections[style]?.files }
+
+    /// The style and kind of a section of icons, or nothing for wallpapers and library folders.
+    static func look(of section: LibrarySection) -> (style: String, part: LookPart)? {
+        for style in styles {
+            if section.path == folders(in: style)?.path { return (style, .folders) }
+            if section.path == files(in: style)?.path { return (style, .files) }
+        }
+        return nil
+    }
 
     /// Finds an icon by its folder and English name, such as "Files/PDF".
     static func icon(_ name: String, style: String = styles[0]) -> LibraryImage? {
