@@ -37,11 +37,15 @@ The icons come in fifteen styles: Cut Paper, Daydream, Black Flag, Moonlight, He
 
 A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
 
-![The Travelling Fair set with its vintage wallpapers and matchbox folders](docs/images/set.png)
+![The Faces of Dada set with twelve portraits of Dada artists and matching folders](docs/images/set.png)
+
+Click a design to see it large, go to the next one with the arrow keys, and click again for its full size.
+
+![The Hannah Höch wallpaper open in the library preview](docs/images/preview.png)
 
 The whole collection can be browsed by kind and style.
 
-![Folder icons in the Tintype style, filtered in the Foldada Collection](docs/images/collection.png)
+![Folder icons in the Enamel style, filtered in the Foldada Collection](docs/images/collection.png)
 
 Every picture is newly drawn for Foldada. The [asset register](docs/ASSET_REGISTER.md) lists the historical works that inspired them.
 
