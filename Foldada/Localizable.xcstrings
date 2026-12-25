@@ -1,0 +1,2878 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ Versions" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εκδόσεις: %@"
+          }
+        }
+      }
+    },
+    "%@ preview" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προεπισκόπηση: %@"
+          }
+        }
+      }
+    },
+    "%lld × %lld pixels" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld × %lld pixel"
+          }
+        }
+      }
+    },
+    "Add images to the folder or choose another one." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προσθέστε εικόνες στον φάκελο ή επιλέξτε άλλον."
+          }
+        }
+      }
+    },
+    "Adjust" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προσαρμογή"
+          }
+        }
+      }
+    },
+    "Already selected" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έχει ήδη επιλεγεί"
+          }
+        }
+      }
+    },
+    "Applied" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμόστηκε"
+          }
+        }
+      }
+    },
+    "Applied. Undo returns the original icon." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμόστηκε. Η αναίρεση επαναφέρει το αρχικό εικονίδιο."
+          }
+        }
+      }
+    },
+    "Apply Icon" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογή"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ακύρωση"
+          }
+        }
+      }
+    },
+    "Cancel Remaining" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ακύρωση υπολοίπων"
+          }
+        }
+      }
+    },
+    "Cancelled before application." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ακυρώθηκε πριν από την εφαρμογή."
+          }
+        }
+      }
+    },
+    "Cannot be opened" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν ανοίγει"
+          }
+        }
+      }
+    },
+    "Change Folder…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αλλαγή φακέλου…"
+          }
+        }
+      }
+    },
+    "Change Image…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αλλαγή εικόνας…"
+          }
+        }
+      }
+    },
+    "Check Recovery…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έλεγχος επαναφοράς…"
+          }
+        }
+      }
+    },
+    "Choose Folder…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλογή φακέλου…"
+          }
+        }
+      }
+    },
+    "Choose Image…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλογή εικόνας…"
+          }
+        }
+      }
+    },
+    "Choose a different destination to keep the original image intact." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε άλλη θέση, για να μείνει ανέπαφη η αρχική εικόνα."
+          }
+        }
+      }
+    },
+    "Choose a folder to see its images here. They stay where they are." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε έναν φάκελο για να δείτε εδώ τις εικόνες του. Οι εικόνες μένουν στη θέση τους."
+          }
+        }
+      }
+    },
+    "Choose a readable image file." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε ένα έγκυρο αρχείο εικόνας."
+          }
+        }
+      }
+    },
+    "Choose an image under 32 MB and 64 megapixels." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε εικόνα έως 32 MB και 64 megapixel."
+          }
+        }
+      }
+    },
+    "Choose an ordinary writable folder or file on local APFS in your home folder." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε έναν απλό φάκελο ή αρχείο με δικαίωμα εγγραφής μέσα στον φάκελο χρήστη σας, σε τοπικό δίσκο APFS."
+          }
+        }
+      }
+    },
+    "Foldada" : {
+      "shouldTranslate" : false
+    },
+    "Foldada themes must be 96 MB or smaller." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τα θέματα Foldada πρέπει να είναι έως 96 MB."
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαγραφή"
+          }
+        }
+      }
+    },
+    "Delete Version…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαγραφή έκδοσης…"
+          }
+        }
+      }
+    },
+    "Delete this version?" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαγραφή αυτής της έκδοσης;"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τέλος"
+          }
+        }
+      }
+    },
+    "Drag the image to move it." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σύρετε την εικόνα για να τη μετακινήσετε."
+          }
+        }
+      }
+    },
+    "Drag to move the image" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σύρετε για μετακίνηση της εικόνας"
+          }
+        }
+      }
+    },
+    "Drop an image here to create a wallpaper." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σύρετε εδώ μια εικόνα για να φτιάξετε ταπετσαρία."
+          }
+        }
+      }
+    },
+    "Drop an image here to create an icon." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σύρετε εδώ μια εικόνα για να φτιάξετε εικονίδιο."
+          }
+        }
+      }
+    },
+    "Enter dimensions from 16 to 7,680 pixels, up to 40 megapixels." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δώστε διαστάσεις από 16 έως 7.680 pixel, έως 40 megapixel συνολικά."
+          }
+        }
+      }
+    },
+    "Export %@…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εξαγωγή %@…"
+          }
+        }
+      }
+    },
+    "Finder Icon Changes" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αλλαγές εικονιδίων"
+          }
+        }
+      }
+    },
+    "Finder Icon Changes…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αλλαγές εικονιδίων…"
+          }
+        }
+      }
+    },
+    "Finder Icons" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικονίδια Finder"
+          }
+        }
+      }
+    },
+    "Folder Unavailable" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ο φάκελος δεν είναι διαθέσιμος"
+          }
+        }
+      }
+    },
+    "Height (px)" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ύψος (px)"
+          }
+        }
+      }
+    },
+    "Horizontal position" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οριζόντια θέση"
+          }
+        }
+      }
+    },
+    "Icon Editor" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικονίδια"
+          }
+        }
+      }
+    },
+    "Icon to apply" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικονίδιο προς εφαρμογή"
+          }
+        }
+      }
+    },
+    "Its file was moved or deleted, or it is a system wallpaper Foldada cannot record. You can choose it again in System Settings." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το αρχείο της μετακινήθηκε ή διαγράφηκε, ή είναι ταπετσαρία του συστήματος που το Foldada δεν μπορεί να καταγράψει. Μπορείτε να την επιλέξετε ξανά από τις Ρυθμίσεις συστήματος."
+          }
+        }
+      }
+    },
+    "Library" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βιβλιοθήκη"
+          }
+        }
+      }
+    },
+    "Back to the library" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιστροφή στη βιβλιοθήκη"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Περισσότερα"
+          }
+        }
+      }
+    },
+    "Needs review" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρειάζεται έλεγχο"
+          }
+        }
+      }
+    },
+    "No Finder icon changes yet." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν υπάρχουν ακόμη αλλαγές εικονιδίων."
+          }
+        }
+      }
+    },
+    "No Images in This Folder" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν υπάρχουν εικόνες σε αυτόν τον φάκελο"
+          }
+        }
+      }
+    },
+    "No Saved Versions" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Καμία αποθηκευμένη έκδοση"
+          }
+        }
+      }
+    },
+    "Notch coverage" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάλυψη notch"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Open Theme" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Άνοιγμα θέματος"
+          }
+        }
+      }
+    },
+    "Open Theme…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Άνοιγμα θέματος…"
+          }
+        }
+      }
+    },
+    "Open in Icon Editor" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Άνοιγμα στα Εικονίδια"
+          }
+        }
+      }
+    },
+    "Open in Wallpaper Studio" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Άνοιγμα στις Ταπετσαρίες"
+          }
+        }
+      }
+    },
+    "Original icon restored." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφέρθηκε το αρχικό εικονίδιο."
+          }
+        }
+      }
+    },
+    "Output height" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τελικό ύψος"
+          }
+        }
+      }
+    },
+    "Output size" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τελικό μέγεθος"
+          }
+        }
+      }
+    },
+    "Output width" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τελικό πλάτος"
+          }
+        }
+      }
+    },
+    "Previous wallpaper restored" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επανήλθε η προηγούμενη ταπετσαρία"
+          }
+        }
+      }
+    },
+    "Put Icon on Folder or File" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικονίδιο σε φάκελο ή αρχείο"
+          }
+        }
+      }
+    },
+    "Put on Folder or File…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογή σε φάκελο ή αρχείο…"
+          }
+        }
+      }
+    },
+    "Ready" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έτοιμο"
+          }
+        }
+      }
+    },
+    "Ready. Replaces the icon Foldada added earlier." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έτοιμο. Αντικαθιστά το εικονίδιο που είχε βάλει το Foldada."
+          }
+        }
+      }
+    },
+    "Remove Folder from Library" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αφαίρεση φακέλου από τη βιβλιοθήκη"
+          }
+        }
+      }
+    },
+    "Reset Placement" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφορά θέσης"
+          }
+        }
+      }
+    },
+    "Restore" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφορά"
+          }
+        }
+      }
+    },
+    "Restore Previous" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προηγούμενη"
+          }
+        }
+      }
+    },
+    "Restore Previous Wallpaper" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιστροφή στην προηγούμενη ταπετσαρία"
+          }
+        }
+      }
+    },
+    "Restore original Finder icon?" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφορά του αρχικού εικονιδίου;"
+          }
+        }
+      }
+    },
+    "Restore this version?" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφορά αυτής της έκδοσης;"
+          }
+        }
+      }
+    },
+    "Restored" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφέρθηκε"
+          }
+        }
+      }
+    },
+    "Restore…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφορά…"
+          }
+        }
+      }
+    },
+    "Return to the wallpaper this one replaced" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιστροφή στην ταπετσαρία που υπήρχε πριν από αυτήν"
+          }
+        }
+      }
+    },
+    "Save Current Version" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθήκευση έκδοσης"
+          }
+        }
+      }
+    },
+    "Save Image…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθήκευση εικόνας…"
+          }
+        }
+      }
+    },
+    "Save Theme…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθήκευση θέματος…"
+          }
+        }
+      }
+    },
+    "Save Wallpaper…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθήκευση…"
+          }
+        }
+      }
+    },
+    "Save a version to keep a local copy of your design." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθηκεύστε μια έκδοση, για να κρατήσετε τοπικό αντίγραφο του σχεδίου σας."
+          }
+        }
+      }
+    },
+    "Saved %@" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθηκεύτηκε: %@"
+          }
+        }
+      }
+    },
+    "Set Anyway" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ορισμός ούτως ή άλλως"
+          }
+        }
+      }
+    },
+    "Set as Wallpaper" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ορισμός ως ταπετσαρία"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εμφάνιση στο Finder"
+          }
+        }
+      }
+    },
+    "Showing the first %lld images." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εμφανίζονται οι πρώτες %lld εικόνες."
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μέγεθος"
+          }
+        }
+      }
+    },
+    "Foldada could not access the item or its saved permission has expired." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Foldada δεν έχει πρόσβαση στο στοιχείο ή έληξε η άδεια που είχε αποθηκευτεί."
+          }
+        }
+      }
+    },
+    "Foldada could not read the current wallpaper." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Foldada δεν μπόρεσε να διαβάσει την τωρινή ταπετσαρία."
+          }
+        }
+      }
+    },
+    "Foldada could not verify the icon change. Its recovery record has been kept." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Foldada δεν μπόρεσε να επιβεβαιώσει την αλλαγή εικονιδίου. Τα στοιχεία επαναφοράς διατηρήθηκαν."
+          }
+        }
+      }
+    },
+    "Foldada will check %@ before restoring its original icon." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Foldada θα ελέγξει το «%@» πριν επαναφέρει το αρχικό εικονίδιο."
+          }
+        }
+      }
+    },
+    "The bar adds height. The image keeps its proportions." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η μπάρα προσθέτει ύψος. Η εικόνα κρατά τις αναλογίες της."
+          }
+        }
+      }
+    },
+    "The image could not be encoded in the selected format." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν ήταν δυνατή η αποθήκευση της εικόνας σε αυτή τη μορφή."
+          }
+        }
+      }
+    },
+    "The image could not be rendered." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν ήταν δυνατή η εμφάνιση της εικόνας."
+          }
+        }
+      }
+    },
+    "The item already has a custom icon or existing icon data." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το στοιχείο έχει ήδη προσαρμοσμένο εικονίδιο."
+          }
+        }
+      }
+    },
+    "The item or its icon changed since it was checked." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το στοιχείο ή το εικονίδιό του άλλαξε μετά τον έλεγχο."
+          }
+        }
+      }
+    },
+    "The library folder was moved, deleted or disconnected." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ο φάκελος της βιβλιοθήκης μετακινήθηκε, διαγράφηκε ή αποσυνδέθηκε."
+          }
+        }
+      }
+    },
+    "The previous wallpaper file was moved or deleted. Choose a wallpaper in System Settings." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το αρχείο της προηγούμενης ταπετσαρίας μετακινήθηκε ή διαγράφηκε. Επιλέξτε ταπετσαρία από τις Ρυθμίσεις συστήματος."
+          }
+        }
+      }
+    },
+    "The saved copy of %@ will be permanently removed from version history." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το αποθηκευμένο αντίγραφο «%@» θα διαγραφεί οριστικά από το ιστορικό."
+          }
+        }
+      }
+    },
+    "The theme contains invalid design settings." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το θέμα περιέχει μη έγκυρες ρυθμίσεις."
+          }
+        }
+      }
+    },
+    "The theme does not contain a supported PNG image." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το θέμα δεν περιέχει υποστηριζόμενη εικόνα PNG."
+          }
+        }
+      }
+    },
+    "Theme version %lld is unsupported by this build." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η έκδοση θέματος %lld δεν υποστηρίζεται από αυτή την εφαρμογή."
+          }
+        }
+      }
+    },
+    "This Display" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αυτή η οθόνη"
+          }
+        }
+      }
+    },
+    "This file is not a readable Foldada theme." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το αρχείο δεν είναι έγκυρο θέμα Foldada."
+          }
+        }
+      }
+    },
+    "This opens the saved design in this editor. Save the current version first if you want to keep those edits." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Θα ανοίξει το αποθηκευμένο σχέδιο. Αν θέλετε να κρατήσετε τις τωρινές αλλαγές, αποθηκεύστε πρώτα μια έκδοση."
+          }
+        }
+      }
+    },
+    "This saved version is no longer available." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αυτή η αποθηκευμένη έκδοση δεν είναι πλέον διαθέσιμη."
+          }
+        }
+      }
+    },
+    "Top coverage · %@" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάλυψη επάνω · %@"
+          }
+        }
+      }
+    },
+    "Unchanged" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χωρίς αλλαγή"
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αναίρεση"
+          }
+        }
+      }
+    },
+    "Untitled design" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σχέδιο χωρίς τίτλο"
+          }
+        }
+      }
+    },
+    "Version Actions" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ενέργειες έκδοσης"
+          }
+        }
+      }
+    },
+    "Versions" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εκδόσεις"
+          }
+        }
+      }
+    },
+    "Versions…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εκδόσεις…"
+          }
+        }
+      }
+    },
+    "Vertical position" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κατακόρυφη θέση"
+          }
+        }
+      }
+    },
+    "Wallpaper Studio" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ταπετσαρίες"
+          }
+        }
+      }
+    },
+    "Wallpaper set" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η ταπετσαρία ορίστηκε"
+          }
+        }
+      }
+    },
+    "Width (px)" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πλάτος (px)"
+          }
+        }
+      }
+    },
+    "You can undo this at any time. Items with a custom icon from another source are skipped." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μπορείτε να το αναιρέσετε όποτε θέλετε. Όσα στοιχεία έχουν προσαρμοσμένο εικονίδιο από αλλού παραλείπονται."
+          }
+        }
+      }
+    },
+    "Your current wallpaper cannot be restored later" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η τωρινή ταπετσαρία δεν θα μπορεί να επανέλθει"
+          }
+        }
+      }
+    },
+    "macOS did not apply the wallpaper." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το macOS δεν εφάρμοσε την ταπετσαρία."
+          }
+        }
+      }
+    },
+    "Different Icon for Each Item…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαφορετικό εικονίδιο ανά στοιχείο…"
+          }
+        }
+      }
+    },
+    "Different Icon for Each Item" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαφορετικό εικονίδιο ανά στοιχείο"
+          }
+        }
+      }
+    },
+    "Add Items…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προσθήκη στοιχείων…"
+          }
+        }
+      }
+    },
+    "Choose an icon for each item. Items without one stay as they are. You can undo this at any time." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε εικονίδιο για κάθε στοιχείο. Όσα μείνουν χωρίς εικονίδιο δεν αλλάζουν. Μπορείτε να το αναιρέσετε όποτε θέλετε."
+          }
+        }
+      }
+    },
+    "Undo All" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αναίρεση όλων"
+          }
+        }
+      }
+    },
+    "No icon chosen" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν έχει επιλεγεί εικονίδιο"
+          }
+        }
+      }
+    },
+    "Choose Icon" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλογή εικονιδίου"
+          }
+        }
+      }
+    },
+    "Choose Icon for %@" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλογή εικονιδίου για: %@"
+          }
+        }
+      }
+    },
+    "Search Icons" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αναζήτηση εικονιδίων"
+          }
+        }
+      }
+    },
+    "No matching icons" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν βρέθηκαν εικονίδια"
+          }
+        }
+      }
+    },
+    "Leave Item Unchanged" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Να μείνει όπως είναι"
+          }
+        }
+      }
+    },
+    "Enhance resolution" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βελτίωση ανάλυσης"
+          }
+        }
+      }
+    },
+    "Makes small images clearer. The result appears in the finished wallpaper." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάνει πιο καθαρές τις μικρές εικόνες. Το αποτέλεσμα φαίνεται στην τελική ταπετσαρία."
+          }
+        }
+      }
+    },
+    "Download the image model?" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λήψη του μοντέλου εικόνας;"
+          }
+        }
+      }
+    },
+    "Download" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λήψη"
+          }
+        }
+      }
+    },
+    "macOS downloads it once from Apple. Your images stay on this Mac." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το macOS το κατεβάζει μία φορά από την Apple. Οι εικόνες σας μένουν σε αυτό το Mac."
+          }
+        }
+      }
+    },
+    "Downloading the image model…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λήψη του μοντέλου εικόνας…"
+          }
+        }
+      }
+    },
+    "Enhancing resolution…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βελτίωση ανάλυσης…"
+          }
+        }
+      }
+    },
+    "macOS could not get the image model. Check your internet connection and try again." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το macOS δεν μπόρεσε να κατεβάσει το μοντέλο εικόνας. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά."
+          }
+        }
+      }
+    },
+    "The resolution could not be enhanced." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν ήταν δυνατή η βελτίωση της ανάλυσης."
+          }
+        }
+      }
+    },
+    "Wallpapers" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ταπετσαρίες"
+          }
+        }
+      }
+    },
+    "Folders" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φάκελοι"
+          }
+        }
+      }
+    },
+    "File Types" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τύποι αρχείων"
+          }
+        }
+      }
+    },
+    "Foldada Collection" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συλλογή Foldada"
+          }
+        }
+      }
+    },
+    "My Folder" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ο φάκελός μου"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εμφάνιση"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εμφάνιση"
+          }
+        }
+      }
+    },
+    "System" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σύστημα"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φωτεινό"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σκούρο"
+          }
+        }
+      }
+    },
+    "Unify Look…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ενιαία όψη…"
+          }
+        }
+      }
+    },
+    "Unify Look" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ενιαία όψη"
+          }
+        }
+      }
+    },
+    "Give a whole folder one style, by file type" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δώστε ένα στιλ σε ολόκληρο φάκελο, ανά τύπο αρχείου"
+          }
+        }
+      }
+    },
+    "Everything inside the folder gets the icon of its kind. Items that already have their own icon stay as they are. You can undo this at any time." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ό,τι υπάρχει μέσα στον φάκελο παίρνει το εικονίδιο του είδους του. Όσα έχουν ήδη δικό τους εικονίδιο μένουν όπως είναι. Μπορείτε να το αναιρέσετε οποτεδήποτε."
+          }
+        }
+      }
+    },
+    "Include subfolders" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Και οι υποφάκελοι"
+          }
+        }
+      }
+    },
+    "Match folder icons to folder names" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικονίδιο φακέλου ανάλογα με το όνομά του"
+          }
+        }
+      }
+    },
+    "No items to change in this folder." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν υπάρχει κάτι να αλλάξει σε αυτόν τον φάκελο."
+          }
+        }
+      }
+    },
+    "Already have their own icon: %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έχουν ήδη δικό τους εικονίδιο: %lld"
+          }
+        }
+      }
+    },
+    "Cannot be changed: %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν μπορούν να αλλάξουν: %lld"
+          }
+        }
+      }
+    },
+    "Code repositories left alone: %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποθετήρια κώδικα που δεν πειράχτηκαν: %lld"
+          }
+        }
+      }
+    },
+    "Only the first %lld items are included." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Περιλαμβάνονται μόνο τα πρώτα %lld στοιχεία."
+          }
+        }
+      }
+    },
+    "Items changed: %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στοιχεία που άλλαξαν: %lld"
+          }
+        }
+      }
+    },
+    "Original icons restored: %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αρχικά εικονίδια που επανήλθαν: %lld"
+          }
+        }
+      }
+    },
+    "Items with a problem: %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στοιχεία με πρόβλημα: %lld"
+          }
+        }
+      }
+    },
+    "Apply to %lld Items" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογή σε %lld στοιχεία"
+          }
+        }
+      }
+    },
+    "The icon replaces the preview Finder shows." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το εικονίδιο αντικαθιστά την προεπισκόπηση του Finder."
+          }
+        }
+      }
+    },
+    "macOS may check apps inside them again." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το macOS ίσως ελέγξει ξανά τις εφαρμογές που περιέχουν."
+          }
+        }
+      }
+    },
+    "Files Foldada does not recognize." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αρχεία που δεν αναγνωρίζει το Foldada."
+          }
+        }
+      }
+    },
+    "%lld items" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld στοιχεία"
+          }
+        }
+      }
+    },
+    "Foldada will check %lld items before restoring their original icons." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Foldada θα ελέγξει %lld στοιχεία πριν επαναφέρει τα αρχικά τους εικονίδια."
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φάκελος"
+          }
+        }
+      }
+    },
+    "Documents" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έγγραφα"
+          }
+        }
+      }
+    },
+    "Downloads" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λήψεις"
+          }
+        }
+      }
+    },
+    "Desktop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γραφείο"
+          }
+        }
+      }
+    },
+    "Pictures" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικόνες"
+          }
+        }
+      }
+    },
+    "Music" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μουσική"
+          }
+        }
+      }
+    },
+    "Movies" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ταινίες"
+          }
+        }
+      }
+    },
+    "Projects" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έργα"
+          }
+        }
+      }
+    },
+    "Code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κώδικας"
+          }
+        }
+      }
+    },
+    "Work" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δουλειά"
+          }
+        }
+      }
+    },
+    "Archive" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αρχειοθήκη"
+          }
+        }
+      }
+    },
+    "Finance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οικονομικά"
+          }
+        }
+      }
+    },
+    "Travel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ταξίδια"
+          }
+        }
+      }
+    },
+    "Books" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βιβλία"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σπίτι"
+          }
+        }
+      }
+    },
+    "School" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σχολείο"
+          }
+        }
+      }
+    },
+    "Games" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παιχνίδια"
+          }
+        }
+      }
+    },
+    "Health" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Υγεία"
+          }
+        }
+      }
+    },
+    "Ideas" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ιδέες"
+          }
+        }
+      }
+    },
+    "Design" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σχέδια"
+          }
+        }
+      }
+    },
+    "Private" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προσωπικά"
+          }
+        }
+      }
+    },
+    "Favorites" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αγαπημένα"
+          }
+        }
+      }
+    },
+    "Food" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φαγητό"
+          }
+        }
+      }
+    },
+    "Nature" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φύση"
+          }
+        }
+      }
+    },
+    "Mail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αλληλογραφία"
+          }
+        }
+      }
+    },
+    "Family" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οικογένεια"
+          }
+        }
+      }
+    },
+    "Pets" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κατοικίδια"
+          }
+        }
+      }
+    },
+    "Podcasts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podcasts"
+          }
+        }
+      }
+    },
+    "Science" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιστήμη"
+          }
+        }
+      }
+    },
+    "Screenshots" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στιγμιότυπα"
+          }
+        }
+      }
+    },
+    "Shopping" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αγορές"
+          }
+        }
+      }
+    },
+    "Sports" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αθλητισμός"
+          }
+        }
+      }
+    },
+    "Theatre" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Θέατρο"
+          }
+        }
+      }
+    },
+    "Tools" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εργαλεία"
+          }
+        }
+      }
+    },
+    "Writing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κείμενα"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κείμενο"
+          }
+        }
+      }
+    },
+    "Document" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έγγραφο"
+          }
+        }
+      }
+    },
+    "PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        }
+      }
+    },
+    "Spreadsheet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Υπολογιστικό φύλλο"
+          }
+        }
+      }
+    },
+    "Presentation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παρουσίαση"
+          }
+        }
+      }
+    },
+    "Image" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικόνα"
+          }
+        }
+      }
+    },
+    "Drawing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σχέδιο"
+          }
+        }
+      }
+    },
+    "Video" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βίντεο"
+          }
+        }
+      }
+    },
+    "Audio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ήχος"
+          }
+        }
+      }
+    },
+    "Archived File" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συμπιεσμένο αρχείο"
+          }
+        }
+      }
+    },
+    "Source Code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πηγαίος κώδικας"
+          }
+        }
+      }
+    },
+    "Web Page" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ιστοσελίδα"
+          }
+        }
+      }
+    },
+    "Data" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεδομένα"
+          }
+        }
+      }
+    },
+    "E-Book" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ηλεκτρονικό βιβλίο"
+          }
+        }
+      }
+    },
+    "Font" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γραμματοσειρά"
+          }
+        }
+      }
+    },
+    "Calendar" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ημερολόγιο"
+          }
+        }
+      }
+    },
+    "Contact" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαφή"
+          }
+        }
+      }
+    },
+    "Email" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email"
+          }
+        }
+      }
+    },
+    "3D Model" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τρισδιάστατο μοντέλο"
+          }
+        }
+      }
+    },
+    "Other File" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Άλλο αρχείο"
+          }
+        }
+      }
+    },
+    "To undo this later, choose Finder Icon Changes in the More menu." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Για αναίρεση αργότερα, επιλέξτε «Αλλαγές εικονιδίων…» στο μενού «Περισσότερα»."
+          }
+        }
+      }
+    },
+    "Suggested Sets" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προτεινόμενα σετ"
+          }
+        }
+      }
+    },
+    "All Sets" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όλα τα σετ"
+          }
+        }
+      }
+    },
+    "Apply Icons…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογή εικονιδίων…"
+          }
+        }
+      }
+    },
+    "Give a whole folder the icons of this set" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δώστε σε έναν ολόκληρο φάκελο τα εικονίδια αυτού του σετ"
+          }
+        }
+      }
+    },
+    "Set" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σετ"
+          }
+        }
+      }
+    },
+    "Folders · %@" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φάκελοι · %@"
+          }
+        }
+      }
+    },
+    "File Types · %@" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τύποι αρχείων · %@"
+          }
+        }
+      }
+    },
+    "%lld wallpapers and matching icons" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ταπετσαρίες και εικονίδια που ταιριάζουν"
+          }
+        }
+      }
+    },
+    "Cars" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αυτοκίνητα"
+          }
+        }
+      }
+    },
+    "Maps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χάρτες"
+          }
+        }
+      }
+    },
+    "Plans" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πρόγραμμα"
+          }
+        }
+      }
+    },
+    "Fashion" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μόδα"
+          }
+        }
+      }
+    },
+    "Contracts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συμβόλαια"
+          }
+        }
+      }
+    },
+    "Apps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εφαρμογές"
+          }
+        }
+      }
+    },
+    "Fonts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γραμματοσειρές"
+          }
+        }
+      }
+    },
+    "Icons" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εικονίδια"
+          }
+        }
+      }
+    },
+    "Dreams" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όνειρα"
+          }
+        }
+      }
+    },
+    "Activism" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ακτιβισμός"
+          }
+        }
+      }
+    },
+    "History" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ιστορία"
+          }
+        }
+      }
+    },
+    "Space" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διάστημα"
+          }
+        }
+      }
+    },
+    "Sea" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Θάλασσα"
+          }
+        }
+      }
+    },
+    "Drinks" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ποτά"
+          }
+        }
+      }
+    },
+    "Gifts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δώρα"
+          }
+        }
+      }
+    },
+    "Robots" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ρομπότ"
+          }
+        }
+      }
+    },
+    "Messages" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μηνύματα"
+          }
+        }
+      }
+    },
+    "Crafts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χειροτεχνίες"
+          }
+        }
+      }
+    },
+    "Camera" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φωτογραφική μηχανή"
+          }
+        }
+      }
+    },
+    "Calls" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κλήσεις"
+          }
+        }
+      }
+    },
+    "Weather" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Καιρός"
+          }
+        }
+      }
+    },
+    "News" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Νέα"
+          }
+        }
+      }
+    },
+    "Toys" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παιχνιδάκια"
+          }
+        }
+      }
+    },
+    "Reports" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αναφορές"
+          }
+        }
+      }
+    },
+    "Security" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ασφάλεια"
+          }
+        }
+      }
+    },
+    "Maths" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μαθηματικά"
+          }
+        }
+      }
+    },
+    "Languages" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γλώσσες"
+          }
+        }
+      }
+    },
+    "Architecture" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αρχιτεκτονική"
+          }
+        }
+      }
+    },
+    "Cycling" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ποδηλασία"
+          }
+        }
+      }
+    },
+    "Mountains" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βουνά"
+          }
+        }
+      }
+    },
+    "Camping" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κατασκήνωση"
+          }
+        }
+      }
+    },
+    "Wedding" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γάμος"
+          }
+        }
+      }
+    },
+    "Magic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μαγεία"
+          }
+        }
+      }
+    },
+    "Comics" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κόμικς"
+          }
+        }
+      }
+    },
+    "Instruments" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μουσικά όργανα"
+          }
+        }
+      }
+    },
+    "Postcards" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Καρτ ποστάλ"
+          }
+        }
+      }
+    },
+    "Electronics" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ηλεκτρονικά"
+          }
+        }
+      }
+    },
+    "Birds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πουλιά"
+          }
+        }
+      }
+    },
+    "Insects" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έντομα"
+          }
+        }
+      }
+    },
+    "Puzzles" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παζλ"
+          }
+        }
+      }
+    },
+    "Someday" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάποτε"
+          }
+        }
+      }
+    },
+    "Costumes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στολές"
+          }
+        }
+      }
+    },
+    "Energy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ενέργεια"
+          }
+        }
+      }
+    },
+    "Breakfast" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πρωινό"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

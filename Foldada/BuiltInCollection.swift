@@ -1,0 +1,158 @@
+import Foundation
+
+/// The wallpapers and icons that ship with Foldada.
+enum BuiltInCollection {
+    /// Styles that each draw the same folders and file types.
+    static let styles = ["Cut Paper", "Daydream", "Black Flag", "Moonlight", "Headlines", "Cabaret", "Blueprint", "Herbarium", "Airmail"]
+
+    static let wallpapers = section("Wallpapers", title: String(localized: "Wallpapers"))
+    static let icons = styles.flatMap { [folders(in: $0), files(in: $0)] }.compactMap { $0 }
+    static let sections = [wallpapers].compactMap { $0 } + icons
+
+    static let sets: [StudioSet] = [
+        StudioSet("Daydream", folders: "Daydream", files: "Daydream", wallpapers: [
+            "Stairs to Nowhere", "Eye Balloon", "Kept Cloud", "Chance Meeting", "Fish Weather",
+            "Egg at Dawn", "House Leaving", "Open Cage", "Field of Eyes",
+            "Balloon People", "Cacti in Love", "Umbrella Migration", "Not the End",
+        ]),
+        StudioSet("Black Flag", folders: "Black Flag", files: "Black Flag", wallpapers: [
+            "Black Flag", "Black Cat", "No Masters", "Bread and Roses",
+            "Wooden Shoe", "Barricade", "Red Wedge", "Loud Silence",
+            "Broken Chain", "Mutual Aid", "Dandelion Uprising", "Free Press",
+        ]),
+        StudioSet("Moonlight", folders: "Moonlight", files: "Moonlight", wallpapers: [
+            "The Moon", "Moth Hour", "Everyday Stars", "Moon in Bed", "Moon on the Line", "Fish Night Song",
+            "Rocket in the Eye", "I Want It", "Piano Pier", "Pea-Green Boat",
+            "Fishing for Time", "Candle Range", "Key Forest",
+        ]),
+        StudioSet("Front Page", folders: "Headlines", files: "Headlines", wallpapers: [
+            "Stop Press", "Typewriter Weather", "Poem by Scissors", "Manifesto", "Eye Machine",
+            "Alphabet on Strike", "Honest Blot", "Free Press", "Punctuation Party",
+        ]),
+        StudioSet("Cabaret", folders: "Cabaret", files: "Cabaret", wallpapers: [
+            "Elephant Tonight", "Tea for Nobody", "Snail Parade", "Marionettes",
+            "Late Rabbit", "Skeleton Evening", "Ace of Nothing", "Not the End",
+        ]),
+        StudioSet("Cut Paper", folders: "Cut Paper", files: "Cut Paper", wallpapers: [
+            "Clock Head", "Dada Evening", "Airship Post", "Gramophone Garden", "Paper City", "And",
+        ]),
+        StudioSet("Machine Age", folders: "Cut Paper", files: "Headlines", wallpapers: [
+            "Machine Portrait", "Train to Zero", "Love Parade", "Mechano", "Clockwork Fish",
+            "Gear Garden",
+        ]),
+        StudioSet("Drawing Board", folders: "Blueprint", files: "Blueprint", wallpapers: [
+            "Plan for Nothing", "Folding a Cloud", "Anatomy of a Hat", "Underground Nowhere", "Cloud Factory",
+        ]),
+        StudioSet("Herbarium", folders: "Herbarium", files: "Herbarium", wallpapers: [
+            "Herbarium of Things", "Mushroom Parliament", "Cabinet of Wings", "Dandelion Uprising", "Hand Garden",
+        ]),
+        StudioSet("Airmail", folders: "Airmail", files: "Airmail", wallpapers: [
+            "Airmail to Nobody", "Pigeon Post", "Postcard from the Moon", "Stamp Republic", "Ticket Wall",
+        ]),
+        StudioSet("Loud Room", folders: "Headlines", files: "Cabaret", wallpapers: [
+            "Noise Orchestra", "Yes No Perhaps", "Punctuation Party", "Domino Parade", "Sound Poem",
+        ]),
+        StudioSet("Deep Water", folders: "Moonlight", files: "Daydream", wallpapers: [
+            "Medusa Choir", "Paper Wave", "Night Whale", "Piano Pier", "Fish Night Song",
+            "Fish at Rush Hour", "Bed at Sea",
+        ]),
+        StudioSet("Strange Garden", folders: "Cabaret", files: "Cut Paper", wallpapers: [
+            "Hand Garden", "Gear Garden", "Market Gentleman", "Field of Eyes",
+        ]),
+        StudioSet("Bad Weather", folders: "Daydream", files: "Headlines", wallpapers: [
+            "Raining Letters", "Rain of Hats", "Kept Cloud", "Typewriter Weather",
+            "Chess Storm", "Cloud Factory", "Umbrella Migration",
+        ]),
+        StudioSet("Night Shift", folders: "Moonlight", files: "Black Flag", wallpapers: [
+            "Juggler of Worlds", "Black Cat", "Radio Rings", "Moon on the Line", "Night Whale",
+            "Flying Library", "Candle Range",
+        ]),
+        StudioSet("Sweet Nonsense", folders: "Cabaret", files: "Daydream", wallpapers: [
+            "Holy Plumbing", "King Spiral", "Door for Nobody", "Sound Poem", "Turned Heads", "Maze for One",
+        ]),
+    ]
+
+    static func folders(in style: String) -> LibrarySection? { styleSections[style]?.folders }
+    static func files(in style: String) -> LibrarySection? { styleSections[style]?.files }
+
+    /// Finds an icon by its folder and English name, such as "Files/PDF".
+    static func icon(_ name: String, style: String = styles[0]) -> LibraryImage? {
+        images[path(name, in: style)]
+    }
+
+    static func wallpaper(_ name: String) -> LibraryImage? {
+        wallpapers?.images.first { fileTitle($0) == name }
+    }
+
+    private static let styleSections = Dictionary(uniqueKeysWithValues: styles.map { style in
+        (style, (
+            folders: section(path("Folders", in: style), title: String(localized: "Folders · \(style)")),
+            files: section(path("Files", in: style), title: String(localized: "File Types · \(style)"))
+        ))
+    })
+
+    private static let images = Dictionary(uniqueKeysWithValues: icons.flatMap { section in
+        section.images.map { ("\(section.path.dropFirst())/\(fileTitle($0))", $0) }
+    })
+
+    /// The first style sits directly in the collection folder.
+    private static func path(_ name: String, in style: String) -> String {
+        style == styles[0] ? name : "Styles/\(style)/\(name)"
+    }
+
+    /// Wallpaper files start with a number that sets their order.
+    private static func fileTitle(_ image: LibraryImage) -> String {
+        image.url.deletingPathExtension().lastPathComponent.replacing(#/^\d+ - /#, with: "")
+    }
+
+    private static func section(_ name: String, title: String) -> LibrarySection? {
+        guard let folder = Bundle.main.url(forResource: "Collection", withExtension: nil)?.appendingPathComponent(name),
+              let found = try? StudioLibrary.scan(folder).sections.first
+        else { return nil }
+        let images = found.images.map { image in
+            let key = fileTitle(image)
+            return LibraryImage(
+                url: image.url, modified: image.modified,
+                title: Bundle.main.localizedString(forKey: key, value: key, table: nil)
+            )
+        }
+        // The leading slash keeps this apart from the relative paths of a library folder.
+        return LibrarySection(path: "/" + name, images: images, title: title)
+    }
+}
+
+/// Wallpapers and icon styles that go well together.
+struct StudioSet: Identifiable, Hashable, Sendable {
+    let name: String
+    let folderStyle: String
+    let fileStyle: String
+    let wallpaperNames: [String]
+
+    init(_ name: String, folders: String, files: String, wallpapers: [String]) {
+        self.name = name
+        folderStyle = folders
+        fileStyle = files
+        wallpaperNames = wallpapers
+    }
+
+    var id: String { name }
+
+    var wallpapers: [LibraryImage] { wallpaperNames.compactMap(BuiltInCollection.wallpaper) }
+
+    var sections: [LibrarySection] {
+        [
+            LibrarySection(path: "/Set/\(name)", images: wallpapers, title: String(localized: "Wallpapers")),
+            BuiltInCollection.folders(in: folderStyle),
+            BuiltInCollection.files(in: fileStyle),
+        ].compactMap { $0 }
+    }
+
+    /// Icons that show the character of the set.
+    var preview: [LibraryImage] {
+        ["Folders/Folder", "Folders/Music", "Files/Text", "Files/Image"].compactMap(icon)
+    }
+
+    func icon(_ name: String) -> LibraryImage? {
+        BuiltInCollection.icon(name, style: name.hasPrefix("Folders/") ? folderStyle : fileStyle)
+    }
+}

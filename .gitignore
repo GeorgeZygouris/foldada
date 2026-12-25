@@ -1,0 +1,19 @@
+# macOS and Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.dSYM
+/.build/
+/.swiftpm/
+
+# Machine-local configuration and private material
+.env
+.env.*
+*.local.xcconfig
+/LocalAssets/
+/LocalBackups/
+/LocalExports/

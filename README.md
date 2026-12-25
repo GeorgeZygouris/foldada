@@ -1,0 +1,67 @@
+<p align="center">
+  <img src="Foldada/Assets.xcassets/AppIcon.appiconset/icon_256.png" width="128" alt="Foldada app icon">
+</p>
+
+# Foldada
+
+Foldada turns your own images into folder icons, file icons and wallpapers on the Mac. It is free, open source and works entirely on your computer.
+
+![A wallpaper framed in Wallpaper Studio](docs/images/wallpaper-studio.png)
+
+## What it does
+
+- **Folder and file icons.** Frame an image and put it on one item or many. You can also give each item its own icon in one step.
+- **Wallpapers.** Crop an image to your display, hide the notch behind a black bar, make small images clearer and set the result as your wallpaper.
+- **Ready-made collection.** Start with 100 wallpapers and 900 folder and file type icons in nine styles, drawn from Dada, surreal and anarchist imagery.
+- **Suggested sets.** Sixteen sets pair wallpapers with matching icons. Open one, use its wallpaper and give a whole folder its icons.
+- **Unify Look.** Give a whole folder one style by file type. Items that already have their own icon stay as they are.
+- **Library.** Choose a folder of images and browse it as thumbnails. Your files stay where they are.
+- **Undo.** Return an item to its original icon or go back to the previous wallpaper, also after closing the app.
+- **Themes and versions.** Save a design with its settings, keep earlier versions and share a theme as one file.
+
+The app is available in English and Greek, with a light and a dark appearance.
+
+| Icon Editor | Library |
+| --- | --- |
+| ![A folder icon in the Icon Editor](docs/images/icon-editor.png) | ![The collection that comes with Foldada](docs/images/library.png) |
+
+## Install
+
+Foldada needs macOS 26 or later. There is no ready-made download yet, so build it with a current version of Xcode. Development uses Xcode 27.2.
+
+1. Download or clone [this repository](https://github.com/GeorgeZygouris/foldada).
+2. Open `Foldada.xcodeproj` in Xcode.
+3. Choose the **Foldada** scheme and **My Mac**, then press **Run**.
+
+No other software or developer account is needed.
+
+## First steps
+
+1. Drop an image into the window.
+2. Drag it into place and set its **Size**.
+3. Choose **Put on Folder or File…** in the Icon Editor, or **Set as Wallpaper** in Wallpaper Studio.
+
+To undo an icon later, choose **More (⋯) → Finder Icon Changes…**. To undo a wallpaper, choose **Restore Previous** in Wallpaper Studio. The [guide](docs/GUIDE.md) explains every feature.
+
+## Good to know
+
+- Icons work on ordinary folders and files in your home folder. Apps, iCloud items and items with a custom icon from another app are skipped.
+- Changing an icon leaves the contents of the file as they are. macOS marks the item with its quarantine attribute, which stays after undo.
+- **Restore Previous** needs the earlier wallpaper file to be in the same place. Foldada asks first when it cannot return to the current wallpaper.
+- The first use of **Enhance resolution** may need a model that macOS downloads from Apple. Foldada asks before the download starts.
+- Foldada has been tested on macOS 27 with Apple silicon and one display. Other setups may behave differently.
+
+## Privacy
+
+Images, themes and history stay on your Mac. Foldada has no account, no analytics and no network access of its own. It runs in the macOS App Sandbox and reaches only the files and folders you choose.
+
+## Project documents
+
+- [Guide](docs/GUIDE.md), [safety rules](docs/SAFETY.md) and [roadmap](ROADMAP.md)
+- [Project map](PROJECT_MAP.md), [architecture](docs/ARCHITECTURE.md), [requirements](docs/REQUIREMENTS.md) and [project charter](docs/PROJECT_CHARTER.md)
+- [Apple API validation](docs/APPLE_API_VALIDATION.md) and [open-source research](docs/OPEN_SOURCE_RESEARCH.md)
+- [Public release checklist](docs/RELEASE.md), [asset register](docs/ASSET_REGISTER.md), [naming review](docs/NAMING_REVIEW.md) and [third-party notices](THIRD_PARTY_NOTICES.md)
+
+## License
+
+Foldada is created by Dadaist and released under the [MIT License](LICENSE).

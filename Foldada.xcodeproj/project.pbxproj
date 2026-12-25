@@ -1,0 +1,271 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		980000000000000000000001 /* FoldadaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000003 /* FoldadaApp.swift */; };
+		980000000000000000000002 /* StudioImageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000004 /* StudioImageRenderer.swift */; };
+		980000000000000000000014 /* StudioTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000015 /* StudioTheme.swift */; };
+		980000000000000000000017 /* StudioVersionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000018 /* StudioVersionStore.swift */; };
+		980000000000000000000019 /* StudioVersionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000001A /* StudioVersionsView.swift */; };
+		98000000000000000000001B /* FinderItemInfo.c in Sources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000001C /* FinderItemInfo.c */; };
+		98000000000000000000001D /* FinderIconChanges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000001E /* FinderIconChanges.swift */; };
+		98000000000000000000001F /* FinderIconSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000020 /* FinderIconSheet.swift */; };
+		980000000000000000000022 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000023 /* Localizable.xcstrings */; };
+		980000000000000000000025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000026 /* Assets.xcassets */; };
+		980000000000000000000039 /* Collection in Resources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000003A /* Collection */; };
+		980000000000000000000027 /* StudioLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000028 /* StudioLibrary.swift */; };
+		980000000000000000000029 /* StudioLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000002A /* StudioLibraryView.swift */; };
+		98000000000000000000002B /* WallpaperChanges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000002C /* WallpaperChanges.swift */; };
+		98000000000000000000002F /* ImageEnhancer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000030 /* ImageEnhancer.swift */; };
+		98000000000000000000002D /* LibraryIconPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98000000000000000000002E /* LibraryIconPicker.swift */; };
+		980000000000000000000037 /* StudioAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000038 /* StudioAppearance.swift */; };
+		980000000000000000000035 /* BuiltInCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000036 /* BuiltInCollection.swift */; };
+		980000000000000000000033 /* UnifyLookSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000034 /* UnifyLookSheet.swift */; };
+		980000000000000000000031 /* UnifiedLook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000032 /* UnifiedLook.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		980000000000000000000003 /* FoldadaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldadaApp.swift; sourceTree = "<group>"; };
+		980000000000000000000004 /* StudioImageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioImageRenderer.swift; sourceTree = "<group>"; };
+		980000000000000000000005 /* Foldada.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Foldada.entitlements; sourceTree = "<group>"; };
+		980000000000000000000006 /* Foldada.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "Foldada.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		980000000000000000000015 /* StudioTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioTheme.swift; sourceTree = "<group>"; };
+		980000000000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		980000000000000000000018 /* StudioVersionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioVersionStore.swift; sourceTree = "<group>"; };
+		98000000000000000000001A /* StudioVersionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioVersionsView.swift; sourceTree = "<group>"; };
+		98000000000000000000001C /* FinderItemInfo.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = FinderItemInfo.c; sourceTree = "<group>"; };
+		98000000000000000000001E /* FinderIconChanges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderIconChanges.swift; sourceTree = "<group>"; };
+		980000000000000000000020 /* FinderIconSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderIconSheet.swift; sourceTree = "<group>"; };
+		980000000000000000000021 /* FinderItemInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FinderItemInfo.h; sourceTree = "<group>"; };
+		980000000000000000000023 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		980000000000000000000026 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		98000000000000000000003A /* Collection */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Collection; sourceTree = "<group>"; };
+		980000000000000000000028 /* StudioLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioLibrary.swift; sourceTree = "<group>"; };
+		98000000000000000000002A /* StudioLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioLibraryView.swift; sourceTree = "<group>"; };
+		98000000000000000000002C /* WallpaperChanges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperChanges.swift; sourceTree = "<group>"; };
+		980000000000000000000030 /* ImageEnhancer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageEnhancer.swift; sourceTree = "<group>"; };
+		98000000000000000000002E /* LibraryIconPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryIconPicker.swift; sourceTree = "<group>"; };
+		980000000000000000000038 /* StudioAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioAppearance.swift; sourceTree = "<group>"; };
+		980000000000000000000036 /* BuiltInCollection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuiltInCollection.swift; sourceTree = "<group>"; };
+		980000000000000000000034 /* UnifyLookSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifyLookSheet.swift; sourceTree = "<group>"; };
+		980000000000000000000032 /* UnifiedLook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedLook.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		980000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		980000000000000000000008 = {
+			isa = PBXGroup;
+			children = (
+				980000000000000000000009 /* Foldada */,
+				98000000000000000000000A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		980000000000000000000009 /* Foldada */ = {
+			isa = PBXGroup;
+			children = (
+				980000000000000000000003 /* FoldadaApp.swift */,
+				980000000000000000000004 /* StudioImageRenderer.swift */,
+				980000000000000000000005 /* Foldada.entitlements */,
+				980000000000000000000015 /* StudioTheme.swift */,
+				980000000000000000000016 /* Info.plist */,
+				980000000000000000000021 /* FinderItemInfo.h */,
+				980000000000000000000020 /* FinderIconSheet.swift */,
+				98000000000000000000001E /* FinderIconChanges.swift */,
+				98000000000000000000001C /* FinderItemInfo.c */,
+				98000000000000000000001A /* StudioVersionsView.swift */,
+				980000000000000000000018 /* StudioVersionStore.swift */,
+				980000000000000000000028 /* StudioLibrary.swift */,
+				98000000000000000000002A /* StudioLibraryView.swift */,
+				98000000000000000000002C /* WallpaperChanges.swift */,
+				980000000000000000000030 /* ImageEnhancer.swift */,
+				98000000000000000000002E /* LibraryIconPicker.swift */,
+				980000000000000000000038 /* StudioAppearance.swift */,
+				980000000000000000000036 /* BuiltInCollection.swift */,
+				980000000000000000000034 /* UnifyLookSheet.swift */,
+				980000000000000000000032 /* UnifiedLook.swift */,
+				980000000000000000000023 /* Localizable.xcstrings */,
+				980000000000000000000026 /* Assets.xcassets */,
+				98000000000000000000003A /* Collection */,
+			);
+			path = Foldada;
+			sourceTree = "<group>";
+		};
+		98000000000000000000000A /* Products */ = {
+			isa = PBXGroup;
+			children = (980000000000000000000006 /* Foldada.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		98000000000000000000000B /* Foldada */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98000000000000000000000C /* Target build configurations */;
+			buildPhases = (
+				98000000000000000000000D /* Sources */,
+				980000000000000000000007 /* Frameworks */,
+				980000000000000000000024 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Foldada;
+			productName = "Foldada";
+			productReference = 980000000000000000000006 /* Foldada.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98000000000000000000000E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {LastSwiftUpdateCheck = 2720; LastUpgradeCheck = 2720;};
+			buildConfigurationList = 98000000000000000000000F /* Project build configurations */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, el);
+			mainGroup = 980000000000000000000008;
+			productRefGroup = 98000000000000000000000A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (98000000000000000000000B /* Foldada */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		980000000000000000000024 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				980000000000000000000022 /* Localizable.xcstrings in Resources */,
+				980000000000000000000025 /* Assets.xcassets in Resources */,
+				980000000000000000000039 /* Collection in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		98000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				980000000000000000000001 /* FoldadaApp.swift in Sources */,
+				980000000000000000000002 /* StudioImageRenderer.swift in Sources */,
+				980000000000000000000014 /* StudioTheme.swift in Sources */,
+				98000000000000000000001F /* FinderIconSheet.swift in Sources */,
+				98000000000000000000001D /* FinderIconChanges.swift in Sources */,
+				98000000000000000000001B /* FinderItemInfo.c in Sources */,
+				980000000000000000000019 /* StudioVersionsView.swift in Sources */,
+				980000000000000000000017 /* StudioVersionStore.swift in Sources */,
+				980000000000000000000027 /* StudioLibrary.swift in Sources */,
+				980000000000000000000029 /* StudioLibraryView.swift in Sources */,
+				98000000000000000000002B /* WallpaperChanges.swift in Sources */,
+				98000000000000000000002F /* ImageEnhancer.swift in Sources */,
+				98000000000000000000002D /* LibraryIconPicker.swift in Sources */,
+				980000000000000000000037 /* StudioAppearance.swift in Sources */,
+				980000000000000000000035 /* BuiltInCollection.swift in Sources */,
+				980000000000000000000033 /* UnifyLookSheet.swift in Sources */,
+				980000000000000000000031 /* UnifiedLook.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		980000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		980000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		980000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Foldada/Foldada.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Foldada/Info.plist;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Foldada/FinderItemInfo.h;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.dadaist-foldada.foldada";
+				PRODUCT_NAME = Foldada;
+			};
+			name = Debug;
+		};
+		980000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_ENTITLEMENTS = Foldada/Foldada.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Foldada/Info.plist;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Foldada/FinderItemInfo.h;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.dadaist-foldada.foldada";
+				PRODUCT_NAME = Foldada;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		98000000000000000000000C /* Target build configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (980000000000000000000012 /* Debug */, 980000000000000000000013 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98000000000000000000000F /* Project build configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (980000000000000000000010 /* Debug */, 980000000000000000000011 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98000000000000000000000E /* Project object */;
+}

@@ -1,0 +1,15 @@
+# Roadmap
+
+Each phase starts with explicit authorization and closes when its completion criteria are met.
+
+| Phase | Scope | Completion criteria |
+| --- | --- | --- |
+| 0.0 Project Foundation | Verify the workspace and tooling, initialize independent local Git, and write the project foundation. | Review all 13 requested files, inventory the external assets without importing them, and create one initial commit on a branch with a clean worktree and no remote. |
+| 0.1 Open-Source Research | Review relevant open-source projects and libraries, document their licenses and fit, and recommend a source license. | Record source and license evidence, maintenance and platform constraints, notice obligations, and adoption decisions. Resolve licensing blockers for any proposed dependency. |
+| 0.2 Apple API Validation | Validate supported application and restoration paths on representative macOS versions, sandbox contexts, target types and displays. | Document a tested capability matrix, minimum OS proposal and export fallbacks. Enable direct writes only for paths with verified backup and restore, including default and custom states. |
+| 1.0 macOS Core | Build local icon import, editing, export, and eligible single and batch application with history and recovery. | Demonstrate supported workflows end to end using cleared fixtures, including denied targets, partial failures, cancellation, retry and restore after restart. |
+| 1.1 Wallpaper and Themes | Add Wallpaper Studio, a local image library, optional notch coverage, theme import and export, and eligible wallpaper application. | Verify preview/export across display layouts, theme round trips and malformed import rejection. Verify wallpaper backup and recovery wherever direct application is offered. |
+| 1.2 macOS Public Release | Prepare a free open-source release. | Adopt a source license, resolve naming and distribution decisions, verify asset rights and third-party notices, and publish supported workflows and recovery instructions. |
+| 2.0 iOS and iPadOS | Port reusable editing, preview, export and theme workflows and evaluate device-specific capabilities. | Verify the reuse paths on both platforms and document supported application and export behavior. Any direct change must pass the same authorization and recovery criteria. |
+
+Phases 0.0 and 0.1 are complete. The [research findings](docs/OPEN_SOURCE_RESEARCH.md) record the source license recommendation and dependency decisions. Phase 0.2 remains in progress for direct system changes. The [Apple API validation report](docs/APPLE_API_VALIDATION.md) records the current evidence and remaining checks. Phase 1.0 includes the local Icon Editor, export and persistent design versions with restore. Single and batch icon application to eligible folders and files, including a different icon per item and a unified look by file type, is available with per-item results, history and restore. Phase 1.1 includes wallpaper editing and PNG export plus version 1 theme import and export. Direct application and restore are available for static wallpapers on the current display and Space.
