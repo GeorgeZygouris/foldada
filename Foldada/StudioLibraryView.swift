@@ -142,6 +142,7 @@ struct StudioLibraryView: View {
     @State private var finderSheet: FinderIconSheet.Content?
     @State private var lookFolders: LookFolders?
     @State private var openedSet: StudioSet?
+    @State private var preview: LibraryPreviewItem?
     @State private var kind = Kind.all
     /// The only icon style shown in the collection, or nothing for all of them.
     @State private var style: String?
@@ -159,6 +160,22 @@ struct StudioLibraryView: View {
             .frame(maxWidth: 520)
             .padding(.vertical, 10)
             content
+        }
+        // The grid stays in place below the preview and keeps its position.
+        .opacity(preview == nil ? 1 : 0)
+        .disabled(preview != nil)
+        .accessibilityHidden(preview != nil)
+        .overlay {
+            if let preview {
+                // The view can read its binding once more while it closes, so the last item stays available.
+                LibraryPreview(
+                    item: Binding { self.preview ?? preview } set: { self.preview = $0 }, model: model, open: open
+                ) {
+                    select(.items($0))
+                } close: {
+                    self.preview = nil
+                }
+            }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .toolbar {
@@ -354,12 +371,24 @@ struct StudioLibraryView: View {
     }
 
     private func grid(_ sections: [LibrarySection]) -> some View {
+        ScrollViewReader { proxy in
+            scrollingGrid(sections)
+                .onChange(of: preview?.image) { last, current in
+                    if current == nil, let last { proxy.scrollTo(last) }
+                }
+        }
+    }
+
+    private func scrollingGrid(_ sections: [LibrarySection]) -> some View {
         ScrollView {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 16)], alignment: .leading, spacing: 16) {
                 ForEach(sections) { section in
                     Section {
                         ForEach(section.images) { image in
                             LibraryCell(image: image, model: model, open: open) {
+                                let images = sections.flatMap(\.images)
+                                preview = images.firstIndex(of: image).map { LibraryPreviewItem(images: images, index: $0) }
+                            } putOnItems: {
                                 select(.items(image))
                             }
                         }
@@ -452,15 +481,14 @@ private struct LibraryCell: View {
     let image: LibraryImage
     let model: LibraryModel
     let open: (URL, StudioDesign) -> Void
+    let view: () -> Void
     let putOnItems: () -> Void
 
     @State private var thumbnail: LibraryThumbnail?
     @State private var failed = false
 
     var body: some View {
-        Button {
-            if let thumbnail { open(image.url, thumbnail.design) }
-        } label: {
+        Button(action: view) {
             VStack(alignment: .leading, spacing: 4) {
                 ZStack {
                     RoundedRectangle(cornerRadius: 8).fill(.quaternary.opacity(0.5))

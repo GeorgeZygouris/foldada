@@ -10,10 +10,10 @@ Foldada turns your own images into folder icons, file icons and wallpapers on th
 
 - **Folder and file icons.** Frame an image and put it on one item or many. You can also give each item its own icon in one step.
 - **Wallpapers.** Crop an image to your display, hide the notch behind a black bar, make small images clearer and set the result as your wallpaper.
-- **Ready-made collection.** Start with 125 wallpapers and 1,200 folder and file type icons in twelve styles, drawn from Dada, surreal and anarchist imagery and old printed paper.
-- **Suggested sets.** Twenty-two sets pair wallpapers with matching icons. Use a whole set, or only one wallpaper, only the folders or only the file icons from it.
+- **Ready-made collection.** Start with 157 wallpapers and 1,500 folder and file type icons in fifteen styles, drawn from Dada, surreal and anarchist imagery and old printed paper.
+- **Suggested sets.** Thirty-one sets pair wallpapers with matching icons. Use a whole set, or only one wallpaper, only the folders or only the file icons from it.
 - **Unify Look.** Give a whole folder one style by file type. Items that already have their own icon stay as they are.
-- **Library.** Choose a folder of images and browse it as thumbnails. Your files stay where they are.
+- **Library.** Choose a folder of images and browse it as thumbnails. Open any design at its full size and move to the next one with the arrow keys. Your files stay where they are.
 - **Undo.** Return an item to its original icon or go back to the previous wallpaper, also after closing the app.
 - **Themes and versions.** Save a design with its settings, keep earlier versions and share a theme as one file.
 
@@ -31,9 +31,9 @@ Three things meet in every picture, held together by Dada humor.
 - **Surrealism:** eyes that watch the sky, stairs to nowhere and a bed that sails at night.
 - **Collage:** torn newspapers, ransom letters, tickets, stamps and scissors.
 
-The icons come in twelve styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium, Airmail, Engraving, Matchbox and Tintype. Each has 80 folders and 20 file types.
+The icons come in fifteen styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium, Airmail, Engraving, Matchbox, Tintype, Merz, Enamel and Big Heads. Each has 80 folders and 20 file types.
 
-![The same icons in all twelve styles](docs/images/styles.png)
+![The same icons in all fifteen styles](docs/images/styles.png)
 
 A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
 

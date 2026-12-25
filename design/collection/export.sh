@@ -15,7 +15,7 @@ shot() {
   kill $pid 2>/dev/null || true; wait $pid 2>/dev/null || true
 }
 mkdir -p "$work/w" "$work/png" "$out/Wallpapers"
-(cd "$work/w" && node "$here/last-wallpapers.mjs" && node "$here/readme-collage.mjs" && node "$here/vintage-wallpapers.mjs"); (cd "$work" && node "$here/styles.mjs")
+(cd "$work/w" && node "$here/last-wallpapers.mjs" && node "$here/readme-collage.mjs" && node "$here/dada-works.mjs"); (cd "$work" && node "$here/styles.mjs")
 shot "$work/icons.html" "$work/icons.png" 2048,3328 0
 swiftc "$here/slice.swift" -o "$work/slice"; "$work/slice" "$work/icons.png" "$work/names.txt" "$out"
 # The other styles use a compact format that keeps transparency.

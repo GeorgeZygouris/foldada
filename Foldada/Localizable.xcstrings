@@ -2962,6 +2962,66 @@
           }
         }
       }
+    },
+    "Previous Design" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Προηγούμενο σχέδιο"
+          }
+        }
+      }
+    },
+    "Next Design" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επόμενο σχέδιο"
+          }
+        }
+      }
+    },
+    "Enlarge" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μεγέθυνση"
+          }
+        }
+      }
+    },
+    "Fit to Window" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σμίκρυνση"
+          }
+        }
+      }
+    },
+    "You can also click the image or press Space" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μπορείς επίσης να κάνεις κλικ στην εικόνα ή να πατήσεις το διάστημα"
+          }
+        }
+      }
+    },
+    "%lld of %lld" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld από %2$lld"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

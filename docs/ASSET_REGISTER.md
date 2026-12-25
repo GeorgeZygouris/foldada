@@ -18,14 +18,14 @@ Six more wallpapers were generated from code written for Foldada with Claude on 
 
 | Assets | Count | Location | Origin | License |
 | --- | ---: | --- | --- | --- |
-| Wallpapers | 125 | `Foldada/Collection/Wallpapers` | Drawn by `design/collection/wallpapers.mjs`, `more-wallpapers.mjs`, `late-wallpapers.mjs`, `last-wallpapers.mjs`, `readme-collage.mjs` and `vintage-wallpapers.mjs` | MIT |
+| Wallpapers | 157 | `Foldada/Collection/Wallpapers` | Drawn by `design/collection/wallpapers.mjs`, `more-wallpapers.mjs`, `late-wallpapers.mjs`, `last-wallpapers.mjs`, `readme-collage.mjs`, `vintage-wallpapers.mjs`, `dada-portraits.mjs` and `dada-works.mjs` | MIT |
 | Folder icons | 80 | `Foldada/Collection/Folders` | Drawn by `design/collection/icons.mjs` | MIT |
 | File type icons | 20 | `Foldada/Collection/Files` | Drawn by `design/collection/icons.mjs` | MIT |
-| Icons in eleven more styles | 1,100 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
+| Icons in fourteen more styles | 1,400 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
 
-These 1,325 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is the middle of the wallpaper Eyes Open. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
+These 1,657 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is the middle of the wallpaper Eyes Open. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
 
-The wallpapers in `vintage-wallpapers.mjs` and the styles Engraving, Matchbox and Tintype follow the general look of printed paper from about 1860 to 1930, such as cabinet cards, matchbox labels, circus bills, remedy bottles, seed packets and banknote engraving. They copy no particular item. All names, brands and texts on them are invented, apart from the café name Le Chat Noir and common slogans.
+The wallpapers in `vintage-wallpapers.mjs`, the old shop scenes in `dada-works.mjs` and the styles Engraving, Matchbox, Tintype and Enamel follow the general look of printed paper from about 1860 to 1930, such as cabinet cards, matchbox labels, circus bills, remedy bottles, seed packets and banknote engraving. They copy no particular item. All names, brands and texts on them are invented, apart from the café name Le Chat Noir and common slogans.
 
 ### Dada works behind the collection
 
@@ -66,10 +66,28 @@ The wallpapers in `vintage-wallpapers.mjs` and the styles Engraving, Matchbox an
 | Barricade | Street barricades of the Paris Commune, 1871 | A pile of furniture under a black flag |
 | Herbarium of Things and the Herbarium style | Edward Lear, *Nonsense Botany*, 1871 | The idea of invented plants with mock Latin names, with new plants and names |
 | Mutual Aid | Peter Kropotkin, *Mutual Aid*, 1902 | The title, with a loaf and ten hands |
+| Hugo Ball, Karawane and Cabaret Voltaire | Hugo Ball, *Karawane* and his cardboard costume; the cabaret at Spiegelgasse 1, Zürich, from February 5, 1916 | Words of the poem, a striped hat and stiff wings, newly drawn, with elephants and an audience |
+| Emmy Hennings | Singer, poet and puppet maker, co-founder of Cabaret Voltaire | A portrait with a new puppet |
+| Sophie Taeuber-Arp | Her grid compositions and *Dada Heads*, 1916–1920 | A new pattern of squares and a half-painted head |
+| Tristan Tzara | *Dada Manifesto 1918*, published in *Dada 3* | The short statement that Dada means nothing, with an invented second line |
+| Poem from a Hat | Tristan Tzara, *To Make a Dadaist Poem*, 1920 | The idea of drawing cut words from a hat, with new words |
+| Hannah Höch and Kitchen Knife | Hannah Höch and her photomontage *Cut with the Kitchen Knife…*, 1919 | The knife of the title and the idea of photomontage, in a new composition with none of her material |
+| Raoul Hausmann | The Berlin Dadasoph, his letter poems and *Mechanical Head*, about 1920 | A ruler and a wheel on a portrait, with invented letters |
+| Kurt Schwitters and Merzbau | Kurt Schwitters, Merz pictures and *Merzbau*, Hannover, about 1923–1937 | Tickets, wood and a new room of angular white planes with niches |
+| Marcel Duchamp and Checkmate Tomorrow | Marcel Duchamp as a chess player, and *Bicycle Wheel*, 1913 | A chess floor and a common wheel standing on a common stool, drawn as symbols |
+| Museum Piece | *Fountain*, signed R. Mutt, 1917 | The idea of a plumbing fixture on a pedestal, with another shape, a fish and an invented signature |
+| The Improved Lady | Leonardo da Vinci, *Mona Lisa*, about 1503, and the moustache Duchamp gave her in 1919 | The pose and landscape type in a new drawing, the joke of a pencilled moustache and an invented inscription |
+| Francis Picabia | Francis Picabia, machine portraits and the magazine *391*, from 1917 | The magazine number, goggles and a small new machine diagram |
+| The Baroness | Elsa von Freytag-Loringhoven, New York, about 1917 | Reports of her clothing: tins, a birdcage, a stamp on the cheek |
+| Man Ray | Man Ray, photograms and solarized photographs, from 1921 | The techniques of negative and shadow, with newly drawn objects |
+| Hans Arp and Squares by Chance | Hans Arp, collages arranged by chance, about 1916–1917 | The idea of dropped paper squares, placed here by a random number generator |
+| Dada Fair | First International Dada Fair, Berlin, 1920 | A gallery with slogans and a hanging figure, with new slogans and figures |
 | Black Flag and its icons | Black flag and circled A | Common symbols of the anarchist movement |
 | Other wallpapers and icons | Dada collage and typography in general | Cut letters, torn newsprint, gears, clocks, eyes and pointing hands |
 
-Bosch died in 1516, Arcimboldo in 1593, Blake in 1827, Grandville in 1847, Hokusai in 1849, Lautréamont in 1870, Blanqui in 1881, Lear in 1888, Jarry in 1907, Posada in 1913, Tenniel and Morgenstern in 1914, Redon in 1916, Apollinaire and Schamberg in 1918, Haeckel in 1919, Kropotkin in 1921, Rorschach in 1922, Steinlen in 1923, Ball and Freytag-Loringhoven in 1927, van Doesburg in 1931, Méliès in 1938, Lissitzky in 1941, Taeuber-Arp in 1943, Schwitters in 1948 and Picabia in 1953, so protection for life plus 70 years has ended. The only texts reproduced are from *Karawane* and the wordless signs of *Fisches Nachtgesang*. Works by Hannah Höch, Raoul Hausmann, Marcel Duchamp, Man Ray, Max Ernst, René Magritte and Salvador Dalí are still protected in the European Union. No work of theirs is copied, and only general techniques such as photomontage and shared motifs such as clouds, doors and long shadows appear. Terms can differ in other countries.
+The twelve portraits show historical people as stylized collages. The faces are built by code from the same simple shapes with different hair, clothes and objects, and none was traced or copied from a photograph. Texts on them are short captions, invented lines and words by Ball. They are not presented as quotations, except for the statement by Tzara named in the table.
+
+Leonardo da Vinci died in 1519, Bosch in 1516, Arcimboldo in 1593, Blake in 1827, Grandville in 1847, Hokusai in 1849, Lautréamont in 1870, Blanqui in 1881, Lear in 1888, Jarry in 1907, Posada in 1913, Tenniel and Morgenstern in 1914, Redon in 1916, Apollinaire and Schamberg in 1918, Haeckel in 1919, Kropotkin in 1921, Rorschach in 1922, Steinlen in 1923, Ball and Freytag-Loringhoven in 1927, van Doesburg in 1931, Méliès in 1938, Lissitzky in 1941, Taeuber-Arp in 1943, Schwitters and Hennings in 1948 and Picabia in 1953, so protection for life plus 70 years has ended. The only texts reproduced are from *Karawane* and the wordless signs of *Fisches Nachtgesang*. Works by Tristan Tzara, Hans Arp, Hannah Höch, Raoul Hausmann, Marcel Duchamp, Man Ray, Max Ernst, René Magritte and Salvador Dalí are still protected in the European Union. No work of theirs is reproduced. The collection uses ideas, techniques such as photomontage, common objects such as a wheel or a moustache, and shared motifs such as clouds, doors and long shadows, always in a new drawing. This is an assessment by the project and not legal advice. Terms can differ in other countries.
 
 ## App icon
 

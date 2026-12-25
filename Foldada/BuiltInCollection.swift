@@ -5,7 +5,7 @@ enum BuiltInCollection {
     /// Styles that each draw the same folders and file types.
     static let styles = [
         "Cut Paper", "Daydream", "Black Flag", "Moonlight", "Headlines", "Cabaret", "Blueprint", "Herbarium", "Airmail",
-        "Engraving", "Matchbox", "Tintype",
+        "Engraving", "Matchbox", "Tintype", "Merz", "Enamel", "Big Heads",
     ]
 
     static let wallpapers = section("Wallpapers", title: String(localized: "Wallpapers"))
@@ -91,6 +91,44 @@ enum BuiltInCollection {
         ]),
         StudioSet("First of May", folders: "Tintype", files: "Black Flag", wallpapers: [
             "First of May", "Wanted Tomorrow", "No Masters Almanac", "Printers Case", "Velocipede Club", "Bread and Roses",
+        ]),
+        StudioSet("Faces of Dada", folders: "Big Heads", files: "Big Heads", wallpapers: [
+            "Hugo Ball", "Emmy Hennings", "Sophie Taeuber-Arp", "Tristan Tzara",
+            "Hannah Höch", "Raoul Hausmann", "Kurt Schwitters", "Marcel Duchamp",
+            "Francis Picabia", "The Baroness", "Man Ray", "Hans Arp",
+        ]),
+        StudioSet("Famous Works", folders: "Merz", files: "Big Heads", wallpapers: [
+            "Museum Piece", "The Improved Lady", "Karawane", "Merzbau",
+            "Kitchen Knife", "Dada Fair", "Cabaret Voltaire", "Squares by Chance",
+            "Dada Evening", "Turned Heads", "Holy Plumbing", "Machine Portrait",
+        ]),
+        StudioSet("Merz", folders: "Merz", files: "Merz", wallpapers: [
+            "Kurt Schwitters", "Merzbau", "And", "Kitchen Knife",
+            "Squares by Chance", "Ticket Wall",
+        ]),
+        StudioSet("Night at the Cabaret", folders: "Cabaret", files: "Big Heads", wallpapers: [
+            "Cabaret Voltaire", "Karawane", "Hugo Ball", "Emmy Hennings",
+            "Sound Poem", "Marionettes",
+        ]),
+        StudioSet("Laws of Chance", folders: "Big Heads", files: "Merz", wallpapers: [
+            "Poem from a Hat", "Squares by Chance", "Checkmate Tomorrow", "Important Nothing",
+            "Clock Without a Boss", "Hans Arp", "Cards of Chance",
+        ]),
+        StudioSet("Corner Shop", folders: "Enamel", files: "Matchbox", wallpapers: [
+            "Corner Shop", "Sardine Club", "Barber of Zürich", "Enamel Street",
+            "Tonic Shelf", "Black Cat Tea", "Seed Packets",
+        ]),
+        StudioSet("Enamel Street", folders: "Enamel", files: "Enamel", wallpapers: [
+            "Enamel Street", "Barber of Zürich", "Corner Shop", "Clock Without a Boss",
+            "The Reply Typewriter",
+        ]),
+        StudioSet("Grand Hotel", folders: "Tintype", files: "Enamel", wallpapers: [
+            "Hotel of Lost Keys", "Luggage Labels", "The Reply Typewriter", "Fortune Machine",
+            "Airship Excursion",
+        ]),
+        StudioSet("Toy Shop", folders: "Matchbox", files: "Big Heads", wallpapers: [
+            "Toy Shop Window", "Fortune Machine", "Circus of Nothing", "Game Without Winners",
+            "Paper Dolls",
         ]),
     ]
 
