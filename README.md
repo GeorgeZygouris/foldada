@@ -1,12 +1,10 @@
-<p align="center">
-  <img src="Foldada/Assets.xcassets/AppIcon.appiconset/icon_256.png" width="128" alt="Foldada app icon">
-</p>
+![A collage of a one-eyed figure in a bowler hat with a black flag in one hand and scissors in the other](docs/images/collage.jpg)
 
 # Foldada
 
 Foldada turns your own images into folder icons, file icons and wallpapers on the Mac. It is free, open source and works entirely on your computer.
 
-![A wallpaper framed in Wallpaper Studio](docs/images/wallpaper-studio.png)
+![Suggested sets of wallpapers and icons in the library](docs/images/library.png)
 
 ## What it does
 
@@ -21,9 +19,27 @@ Foldada turns your own images into folder icons, file icons and wallpapers on th
 
 The app is available in English and Greek, with a light and a dark appearance.
 
-| Icon Editor | Library |
+| Wallpaper Studio | Icon Editor |
 | --- | --- |
-| ![A folder icon in the Icon Editor](docs/images/icon-editor.png) | ![The collection that comes with Foldada](docs/images/library.png) |
+| ![A wallpaper framed in Wallpaper Studio](docs/images/wallpaper-studio.png) | ![A folder icon in the Icon Editor](docs/images/icon-editor.png) |
+
+## The collection
+
+Three things meet in every picture, held together by Dada humor.
+
+- **Anarchism:** black flags, black cats, broken chains, shared bread and no masters.
+- **Surrealism:** eyes that watch the sky, stairs to nowhere and a bed that sails at night.
+- **Collage:** torn newspapers, ransom letters, tickets, stamps and scissors.
+
+The icons come in nine styles: Cut Paper, Daydream, Black Flag, Moonlight, Headlines, Cabaret, Blueprint, Herbarium and Airmail. Each has 80 folders and 20 file types.
+
+![The same icons in all nine styles](docs/images/styles.png)
+
+A set brings a style and its wallpapers together.
+
+![The Herbarium set with its wallpapers and folder icons](docs/images/set.png)
+
+Every picture is newly drawn for Foldada. The [asset register](docs/ASSET_REGISTER.md) lists the historical works that inspired them.
 
 ## Install
 

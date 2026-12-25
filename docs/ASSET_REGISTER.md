@@ -23,7 +23,7 @@ Six more wallpapers were generated from code written for Foldada with Claude on 
 | File type icons | 20 | `Foldada/Collection/Files` | Drawn by `design/collection/icons.mjs` | MIT |
 | Icons in eight more styles | 800 | `Foldada/Collection/Styles` | Drawn by `design/collection/styles.mjs` | MIT |
 
-These 1,000 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
+These 1,000 images were generated on December 24 and 25, 2026 from code written for Foldada with Claude. Every image is a new collage with English lettering. None contains a photograph, a scan or a copy of an existing artwork. Paper, halftone figures, music sheets and newsprint text are all drawn or invented by the same code. The screenshots in `docs/images` show this collection. The collage at the top of the README is drawn by `design/collection/readme-collage.mjs` and is also covered by the MIT License. Lettering is rendered as pixels with fonts installed on macOS and no font file is included. `design/collection/export.sh` recreates the images with Node.js and Google Chrome.
 
 ### Dada works behind the collection
 
