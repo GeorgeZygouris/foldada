@@ -35,9 +35,13 @@ The icons come in twelve styles: Cut Paper, Daydream, Black Flag, Moonlight, Hea
 
 ![The same icons in all twelve styles](docs/images/styles.png)
 
-A set brings a style and its wallpapers together.
+A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
 
-![The Herbarium set with its wallpapers and folder icons](docs/images/set.png)
+![The Travelling Fair set with its vintage wallpapers and matchbox folders](docs/images/set.png)
+
+The whole collection can be browsed by kind and style.
+
+![Folder icons in the Tintype style, filtered in the Foldada Collection](docs/images/collection.png)
 
 Every picture is newly drawn for Foldada. The [asset register](docs/ASSET_REGISTER.md) lists the historical works that inspired them.
 
