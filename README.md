@@ -21,7 +21,7 @@ The app is available in English and Greek, with a light and a dark appearance.
 
 | Wallpaper Studio | Icon Editor |
 | --- | --- |
-| ![The Visit Yesterday wallpaper in Wallpaper Studio](docs/images/wallpaper-studio.png) | ![A Linocut folder icon in the Icon Editor](docs/images/icon-editor.png) |
+| ![The Machine for Buttering Clouds wallpaper in Wallpaper Studio](docs/images/wallpaper-studio.png) | ![A Contraption folder icon in the Icon Editor](docs/images/icon-editor.png) |
 
 ## The collection
 
@@ -39,15 +39,15 @@ The icons come in twenty-one styles: Cut Paper, Daydream, Black Flag, Moonlight,
 
 A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
 
-![The Fortune Tellers set with seven wallpapers and folders in the Tarot style](docs/images/set.png)
+![The Behind the Keyhole set with six wallpapers and folders in the Keyhole style](docs/images/set.png)
 
 Click a design to see it large, go to the next one with the arrow keys, and click again for its full size.
 
-![The Nowhere Express wallpaper open in the library preview](docs/images/preview.png)
+![The Sea Wears a Suit wallpaper open in the library preview](docs/images/preview.png)
 
 The whole collection can be browsed by kind and style.
 
-![Folder icons in the Voyage style, filtered in the Foldada Collection](docs/images/collection.png)
+![Folder icons in the Chaos style, filtered in the Foldada Collection](docs/images/collection.png)
 
 Every picture is newly drawn for Foldada. The [asset register](docs/ASSET_REGISTER.md) lists the historical works that inspired them.
 
