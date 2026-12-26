@@ -190,7 +190,6 @@ struct StudioLibraryView: View {
             ToolbarItem(placement: .primaryAction) {
                 Menu {
                     Button("Different Icon for Each Item…") { select(.separateItems) }
-                    Button("Finder Icon Changes…") { finderSheet = .history }
                     Divider()
                     Button("Change Folder…") { select(.libraryFolder) }
                     Button("Show in Finder") {

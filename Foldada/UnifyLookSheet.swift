@@ -238,7 +238,7 @@ struct UnifyLookSheet: View {
             }
         }
         if !applied.isEmpty {
-            Text("To undo this later, choose Finder Icon Changes in the More menu.")
+            Text("To undo this later, choose Restore at the top of the window.")
                 .foregroundStyle(.secondary)
         }
     }

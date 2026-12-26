@@ -6,7 +6,7 @@ Drop an image into the window or choose **Choose Image…**, then drag the image
 
 ## Put an icon on a folder or file
 
-Choose **Put on Folder or File…** and select one or more items in your home folder. Foldada lists each item before you choose **Apply Icon**. **Undo** returns the original icon, and **More (⋯) → Finder Icon Changes…** does the same later. Foldada can replace an icon it added earlier. Items with a custom icon from another source, iCloud items, apps, programs and scripts are skipped.
+Choose **Put on Folder or File…** and select one or more items in your home folder. Foldada lists each item before you choose **Apply Icon**. **Undo** returns the original icon, and **Restore…** at the top of the window does the same later. Foldada can replace an icon it added earlier. Items with a custom icon from another source, iCloud items, apps, programs and scripts are skipped.
 
 A file icon applies to that file alone. The file's contents stay unchanged. macOS marks items changed by Foldada with its quarantine attribute, which remains after undo. Common documents open without a warning. Avoid adding icons to archives or disk images that contain apps, because macOS may check those apps again when they open.
 
@@ -16,7 +16,7 @@ Switch to **Wallpaper Studio** and drop or choose an image. The output starts at
 
 **Enhance resolution** makes images of up to 1,920 × 1,920 pixels clearer with the super-resolution model included with macOS. The option appears when the Mac supports it. Foldada asks before macOS downloads the model from Apple the first time. Images are processed on the Mac and the original file stays unchanged. Themes and versions keep the original image and remember the option.
 
-**Set as Wallpaper** applies the preview to the current display and Space. **Restore Previous** returns to the wallpaper it replaced, also after relaunch, while the Foldada wallpaper is still showing and the earlier file is in the same place. Foldada checks for that file before changing anything and asks first when it cannot return to the current wallpaper. Applied wallpapers stay in Foldada's local storage because macOS and other Spaces may still use them.
+**Set as Wallpaper** applies the preview to the current display and Space. **Restore Previous**, or **Restore…** at the top of the window, returns to the wallpaper it replaced, also after relaunch, while the Foldada wallpaper is still showing and the earlier file is in the same place. Foldada checks for that file before changing anything and asks first when it cannot return to the current wallpaper. Applied wallpapers stay in Foldada's local storage because macOS and other Spaces may still use them.
 
 Both editors work locally. The first image or frame of a supported image file is imported, with a 32 MB and 64-megapixel input limit.
 
@@ -41,7 +41,7 @@ To give several folders or files their own icons in one step, choose **More (⋯
 
 Only items without a custom icon change. New files added later keep the standard icon until you run it again. Four types start switched off. An icon on an image or video hides its Finder preview, an icon on an archive can make macOS check the apps inside it again, and the last type covers files Foldada does not recognize. The chosen folder itself, apps, programs, scripts and iCloud items stay as they are. So do folders with a Git, Mercurial or Subversion repository, because a folder icon is a file that would show up as a change there. One run covers up to 5,000 items and takes about a minute for every 400.
 
-**Undo All** returns the original icons right after a run. Later, **More (⋯) → Finder Icon Changes…** lists the run as one entry with a single **Restore…** button.
+**Undo All** returns the original icons right after a run. Later, **Restore…** at the top of the window lists the run as one entry with a single **Restore…** button, and **Restore All Icons…** returns everything Foldada changed.
 
 ## Save and reopen a theme
 

@@ -344,26 +344,6 @@
         }
       }
     },
-    "Finder Icon Changes" : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αλλαγές εικονιδίων"
-          }
-        }
-      }
-    },
-    "Finder Icon Changes…" : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αλλαγές εικονιδίων…"
-          }
-        }
-      }
-    },
     "Finder Icons" : {
       "localizations" : {
         "el" : {
@@ -2299,16 +2279,6 @@
         }
       }
     },
-    "To undo this later, choose Finder Icon Changes in the More menu." : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Για αναίρεση αργότερα, επιλέξτε «Αλλαγές εικονιδίων…» στο μενού «Περισσότερα»."
-          }
-        }
-      }
-    },
     "Suggested Sets" : {
       "localizations" : {
         "el" : {
@@ -3149,6 +3119,66 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Βάλτε την ταπετσαρία του και τα εικονίδιά του στους φακέλους και τα αρχεία σας"
+          }
+        }
+      }
+    },
+    "Bring back the wallpaper you had before this one." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φέρτε πίσω την ταπετσαρία που είχατε πριν από αυτή."
+          }
+        }
+      }
+    },
+    "Bring back your previous wallpaper and original icons" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φέρτε πίσω την προηγούμενη ταπετσαρία και τα αρχικά εικονίδια"
+          }
+        }
+      }
+    },
+    "Restore All Icons…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επαναφορά όλων των εικονιδίων…"
+          }
+        }
+      }
+    },
+    "The wallpaper on this display was not set by Foldada." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η ταπετσαρία αυτής της οθόνης δεν μπήκε από το Foldada."
+          }
+        }
+      }
+    },
+    "To undo this later, choose Restore at the top of the window." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Για αναίρεση αργότερα, επιλέξτε «Επαναφορά…» στο πάνω μέρος του παραθύρου."
+          }
+        }
+      }
+    },
+    "Wallpaper" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ταπετσαρία"
           }
         }
       }

@@ -105,6 +105,7 @@ struct WallpaperControls: View {
 
     @State private var status: LocalizedStringKey?
     @State private var canRestore = false
+    @State private var ownRevision = 0
     @State private var confirming = false
     @State private var error: String?
 
@@ -135,6 +136,11 @@ struct WallpaperControls: View {
         }
         .onAppear(perform: refresh)
         .onChange(of: image) { status = nil }
+        .onChange(of: WallpaperChanges.shared.revision) {
+            refresh()
+            // The message stays only for a change made here.
+            if !working, WallpaperChanges.shared.revision != ownRevision { status = nil }
+        }
         .alert("Your current wallpaper cannot be restored later", isPresented: $confirming) {
             Button("Set Anyway", action: apply)
             Button("Cancel", role: .cancel) {}
@@ -182,6 +188,7 @@ struct WallpaperControls: View {
             }
             do {
                 try await action(desktop)
+                ownRevision = WallpaperChanges.shared.revision
                 self.status = status
             } catch {
                 self.error = error.localizedDescription

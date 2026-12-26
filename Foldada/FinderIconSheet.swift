@@ -47,6 +47,8 @@ struct FinderIconSheet: View {
     @State private var error: String?
     @State private var busy = true
     @State private var stopRequested = false
+    @State private var canRestoreWallpaper = false
+    @State private var wallpaperRestored = false
 
     private var eligible: [FinderIconTarget] {
         var seen = Set<FinderItemIdentity>()
@@ -70,7 +72,7 @@ struct FinderIconSheet: View {
                 case .assign:
                     Text("Different Icon for Each Item").font(.headline)
                 case .history:
-                    Text("Finder Icon Changes").font(.headline)
+                    Text("Restore").font(.headline)
                 }
                 Spacer()
                 if case .assign = content, results.isEmpty {
@@ -92,6 +94,19 @@ struct FinderIconSheet: View {
                             .foregroundStyle(.secondary)
                         ForEach(targets) { row($0, library: library) }
                     case .history:
+                        wallpaperRow
+                        Divider()
+                        HStack {
+                            Text("Icons").font(.title3.weight(.semibold))
+                            Spacer()
+                            if changes.filter({ !$0.recoverable.isEmpty }).count > 1 {
+                                Button("Restore All Icons…") {
+                                    restoring = HistoryEntry(changes: changes.flatMap(\.recoverable))
+                                }
+                                .buttonStyle(.borderedProminent)
+                                .disabled(busy)
+                            }
+                        }
                         if changes.isEmpty && !busy {
                             Text("No Finder icon changes yet.").foregroundStyle(.secondary)
                         }
@@ -149,7 +164,9 @@ struct FinderIconSheet: View {
         .task {
             switch content {
             case .apply(_, let urls), .assign(let urls, _): add(urls)
-            case .history: loadHistory()
+            case .history:
+                refreshWallpaper()
+                loadHistory()
             }
             busy = false
             if case .assign(_, let library) = content {
@@ -185,6 +202,49 @@ struct FinderIconSheet: View {
             Button("OK") { error = nil }
         } message: {
             Text(error ?? "")
+        }
+    }
+
+    private var wallpaperRow: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Wallpaper").font(.title3.weight(.semibold))
+            HStack {
+                Group {
+                    if canRestoreWallpaper {
+                        Text("Bring back the wallpaper you had before this one.")
+                    } else if wallpaperRestored {
+                        Label("Previous wallpaper restored", systemImage: "checkmark.circle.fill")
+                    } else {
+                        Text("The wallpaper on this display was not set by Foldada.")
+                    }
+                }
+                .foregroundStyle(.secondary)
+                Spacer()
+                if canRestoreWallpaper {
+                    Button("Restore Previous Wallpaper", action: restoreWallpaper)
+                        .buttonStyle(.borderedProminent)
+                        .disabled(busy)
+                }
+            }
+        }
+    }
+
+    private func refreshWallpaper() {
+        canRestoreWallpaper = WallpaperDesktop.current.map(WallpaperChanges.shared.canRestore) ?? false
+    }
+
+    private func restoreWallpaper() {
+        guard let desktop = WallpaperDesktop.current else { return }
+        busy = true
+        Task {
+            do {
+                try await WallpaperChanges.shared.restore(on: desktop)
+                wallpaperRestored = true
+            } catch {
+                self.error = error.localizedDescription
+            }
+            refreshWallpaper()
+            busy = false
         }
     }
 
@@ -335,7 +395,8 @@ struct FinderIconSheet: View {
                     entries.append(HistoryEntry(changes: [change]))
                 }
             }
-            changes = entries
+            // What can still be restored comes first.
+            changes = entries.filter { !$0.recoverable.isEmpty } + entries.filter(\.recoverable.isEmpty)
         } catch {
             self.error = error.localizedDescription
         }

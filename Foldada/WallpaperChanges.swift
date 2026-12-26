@@ -1,4 +1,5 @@
 import AppKit
+import Observation
 import UniformTypeIdentifiers
 
 struct WallpaperState {
@@ -44,6 +45,7 @@ enum WallpaperError: LocalizedError {
 /// An applied image and its record share a name, so the wallpaper on screen identifies its own record.
 /// This keeps every display and Space independent and leaves later changes made elsewhere alone.
 @MainActor
+@Observable
 final class WallpaperChanges {
     private struct Record: Codable {
         let date: Date
@@ -56,6 +58,9 @@ final class WallpaperChanges {
     static let shared = WallpaperChanges(directory: URL.applicationSupportDirectory
         .appendingPathComponent("Foldada", isDirectory: true)
         .appendingPathComponent("Wallpapers", isDirectory: true))
+
+    /// Grows with every change, so each view that offers to restore stays current.
+    private(set) var revision = 0
 
     private let directory: URL
     private let files = FileManager.default
@@ -120,7 +125,10 @@ final class WallpaperChanges {
     private func set(_ state: WallpaperState, on desktop: WallpaperDesktop) async throws {
         try desktop.write(state)
         for _ in 0..<20 {
-            if let current = desktop.read()?.url, isSame(current, state.url) { return }
+            if let current = desktop.read()?.url, isSame(current, state.url) {
+                revision += 1
+                return
+            }
             try await Task.sleep(for: .milliseconds(100))
         }
         throw WallpaperError.notApplied

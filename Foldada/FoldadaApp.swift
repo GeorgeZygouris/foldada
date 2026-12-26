@@ -42,6 +42,7 @@ private struct StudioWindow: View {
     @State private var showingThemeImporter = false
     @State private var importingTheme = false
     @State private var themeError: String?
+    @State private var restoring: FinderIconSheet.Content?
 
     var body: some View {
         TabView(selection: $selectedTab) {
@@ -59,7 +60,17 @@ private struct StudioWindow: View {
             }
         }
         .padding(12)
-        .frame(minWidth: 700, minHeight: 540)
+        .frame(minWidth: 760, minHeight: 540)
+        .toolbar {
+            ToolbarItem(placement: .navigation) {
+                Button { restoring = .history } label: {
+                    Label("Restore…", systemImage: "arrow.uturn.backward")
+                        .labelStyle(.titleAndIcon)
+                }
+                .help("Bring back your previous wallpaper and original icons")
+            }
+        }
+        .sheet(item: $restoring) { FinderIconSheet(content: $0) }
         .fileImporter(isPresented: $showingThemeImporter, allowedContentTypes: [StudioTheme.contentType], onCompletion: importTheme)
         .alert("Open Theme", isPresented: Binding(
             get: { themeError != nil },
@@ -158,6 +169,7 @@ private struct ImageEditorView: View {
     @State private var dropTargeted = false
     @State private var showingAdjustments = false
     @State private var canRestoreWallpaper = false
+    @State private var ownRevision = 0
     @State private var confirmingWallpaper = false
     @State private var settingWallpaper = false
     @State private var canEnhance = false
@@ -233,12 +245,6 @@ private struct ImageEditorView: View {
                     Button("Save Theme…", action: saveTheme).disabled(!canExport)
                     Divider()
                     Button("Versions…") { showingVersions = true }
-                    if mode == .icon {
-                        Button("Finder Icon Changes…") { finderSheet = .history }
-                    } else {
-                        Button("Restore Previous Wallpaper", action: restoreWallpaper)
-                            .disabled(!canRestoreWallpaper)
-                    }
                     Divider()
                     ForEach(mode.exportFormats, id: \.self) { format in
                         Button("Export \(format.label)…") { export(format) }.disabled(!canExport)
@@ -316,6 +322,11 @@ private struct ImageEditorView: View {
             Text("macOS downloads it once from Apple. Your images stay on this Mac.")
         }
         .onAppear(perform: refreshWallpaperState)
+        .onChange(of: WallpaperChanges.shared.revision) {
+            refreshWallpaperState()
+            // The message stays only for a change made here.
+            if mode == .wallpaper, !settingWallpaper, WallpaperChanges.shared.revision != ownRevision { exportStatus = nil }
+        }
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
             refreshWallpaperState()
         }
@@ -701,6 +712,7 @@ private struct ImageEditorView: View {
             }
             do {
                 try await change(desktop)
+                ownRevision = WallpaperChanges.shared.revision
                 exportStatus = status
             } catch {
                 self.error = error.localizedDescription

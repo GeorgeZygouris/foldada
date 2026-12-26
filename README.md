@@ -41,6 +41,8 @@ A set brings wallpapers and icons together. **Use This Set…** puts its wallpap
 
 ![The Behind the Keyhole set with six wallpapers and folders in the Keyhole style](docs/images/set.png)
 
+![The Use This Set window: choose a wallpaper, then where the icons go](docs/images/use-set.png)
+
 Click a design to see it large, go to the next one with the arrow keys, and click again for its full size.
 
 ![The Sea Wears a Suit wallpaper open in the library preview](docs/images/preview.png)
@@ -67,7 +69,7 @@ No other software or developer account is needed.
 2. Drag it into place and set its **Size**.
 3. Choose **Put on Folder or File…** in the Icon Editor, or **Set as Wallpaper** in Wallpaper Studio.
 
-To undo an icon later, choose **More (⋯) → Finder Icon Changes…**. To undo a wallpaper, choose **Restore Previous** in Wallpaper Studio. The [guide](docs/GUIDE.md) explains every feature.
+To undo anything later, choose **Restore…** at the top of the window. It brings back the previous wallpaper and the original icons. The [guide](docs/GUIDE.md) explains every feature.
 
 ## Good to know
 
