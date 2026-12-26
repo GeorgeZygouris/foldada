@@ -25,6 +25,7 @@
 		980000000000000000000037 /* StudioAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000038 /* StudioAppearance.swift */; };
 		980000000000000000000035 /* BuiltInCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000036 /* BuiltInCollection.swift */; };
 		980000000000000000000033 /* UnifyLookSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000034 /* UnifyLookSheet.swift */; };
+		980000000000000000000040 /* UseSetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000041 /* UseSetSheet.swift */; };
 		980000000000000000000031 /* UnifiedLook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000032 /* UnifiedLook.swift */; };
 		980000000000000000000071 /* LibraryPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980000000000000000000072 /* LibraryPreview.swift */; };
 /* End PBXBuildFile section */
@@ -53,6 +54,7 @@
 		980000000000000000000038 /* StudioAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioAppearance.swift; sourceTree = "<group>"; };
 		980000000000000000000036 /* BuiltInCollection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuiltInCollection.swift; sourceTree = "<group>"; };
 		980000000000000000000034 /* UnifyLookSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifyLookSheet.swift; sourceTree = "<group>"; };
+		980000000000000000000041 /* UseSetSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseSetSheet.swift; sourceTree = "<group>"; };
 		980000000000000000000032 /* UnifiedLook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedLook.swift; sourceTree = "<group>"; };
 		980000000000000000000072 /* LibraryPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryPreview.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -97,6 +99,7 @@
 				980000000000000000000038 /* StudioAppearance.swift */,
 				980000000000000000000036 /* BuiltInCollection.swift */,
 				980000000000000000000034 /* UnifyLookSheet.swift */,
+				980000000000000000000041 /* UseSetSheet.swift */,
 				980000000000000000000032 /* UnifiedLook.swift */,
 				980000000000000000000072 /* LibraryPreview.swift */,
 				980000000000000000000023 /* Localizable.xcstrings */,
@@ -183,6 +186,7 @@
 				980000000000000000000037 /* StudioAppearance.swift in Sources */,
 				980000000000000000000035 /* BuiltInCollection.swift in Sources */,
 				980000000000000000000033 /* UnifyLookSheet.swift in Sources */,
+				980000000000000000000040 /* UseSetSheet.swift in Sources */,
 				980000000000000000000031 /* UnifiedLook.swift in Sources */,
 				980000000000000000000071 /* LibraryPreview.swift in Sources */,
 			);

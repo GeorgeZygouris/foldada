@@ -37,7 +37,7 @@ The icons come in twenty-one styles: Cut Paper, Daydream, Black Flag, Moonlight,
 
 ![The same icons in all twenty-one styles](docs/images/styles.png)
 
-A set brings wallpapers and icons together. Apply all of its icons, or only the folders or files.
+A set brings wallpapers and icons together. **Use This Set…** puts its wallpaper on your desktop and its icons on what is inside a folder, or only one of the two.
 
 ![The Behind the Keyhole set with six wallpapers and folders in the Keyhole style](docs/images/set.png)
 

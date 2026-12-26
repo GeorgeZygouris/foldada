@@ -115,8 +115,6 @@ struct StudioLibraryView: View {
         case items(LibraryImage)
         /// Items that each receive their own image.
         case separateItems
-        /// Folders whose contents receive the icons of a set by kind.
-        case unifiedLook(StudioSet, LookPart)
     }
 
     private enum Source: String {
@@ -142,6 +140,13 @@ struct StudioLibraryView: View {
     @State private var finderSheet: FinderIconSheet.Content?
     @State private var lookFolders: LookFolders?
     @State private var openedSet: StudioSet?
+    @State private var usedSet: StudioSet?
+    @State private var choosingLook = false
+    /// The folder dialog waits for the open sheet to close.
+    @State private var choosesLookNext = false
+    @State private var lookStart: URL?
+    /// The set and the part of it that the chosen folders receive.
+    @State private var look = (set: BuiltInCollection.sets[0], part: LookPart.everything)
     @State private var preview: LibraryPreviewItem?
     @State private var kind = Kind.all
     /// The only icon style shown in the collection, or nothing for all of them.
@@ -169,18 +174,17 @@ struct StudioLibraryView: View {
             if let preview {
                 // The view can read its binding once more while it closes, so the last item stays available.
                 LibraryPreview(
-                    item: Binding { self.preview ?? preview } set: { self.preview = $0 }, model: model, open: open
-                ) {
-                    select(.items($0))
-                } close: {
-                    self.preview = nil
-                }
+                    item: Binding { self.preview ?? preview } set: { self.preview = $0 }, model: model, open: open,
+                    putOnItems: { select(.items($0)) },
+                    useSet: source == .sets ? openedSet.map { set in { usedSet = set } } : nil,
+                    close: { self.preview = nil }
+                )
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
-                Button("Unify Look…") { select(.unifiedLook(currentSet, .everything)) }
+                Button("Unify Look…") { chooseFolders(for: currentSet, .everything) }
                     .help("Give a whole folder one style, by file type")
             }
             ToolbarItem(placement: .primaryAction) {
@@ -219,12 +223,6 @@ struct StudioLibraryView: View {
                 } catch {
                     model.error = error.localizedDescription
                 }
-            case .unifiedLook(let set, let part):
-                do {
-                    lookFolders = LookFolders(urls: try selection.get(), set: set, part: part)
-                } catch {
-                    model.error = error.localizedDescription
-                }
             case .libraryFolder:
                 if case .success = selection { source = .folder }
                 Task {
@@ -235,7 +233,30 @@ struct StudioLibraryView: View {
             }
         }
         .sheet(item: $finderSheet) { FinderIconSheet(content: $0) }
-        .sheet(item: $lookFolders) { UnifyLookSheet(folders: $0.urls, library: model, set: $0.set, part: $0.part) }
+        .background {
+            // Each view presents a single file dialog.
+            Color.clear.lookFolderImporter(isPresented: $choosingLook, startingAt: lookStart) { selection in
+                do {
+                    lookFolders = LookFolders(urls: try selection.get(), set: look.set, part: look.part)
+                } catch {
+                    model.error = error.localizedDescription
+                }
+            }
+        }
+        .sheet(item: $usedSet, onDismiss: chooseNextLook) { set in
+            UseSetSheet(set: set, library: model, wallpaper: preview?.image) { folder in
+                look = (set, .everything)
+                lookStart = folder
+                choosesLookNext = true
+                usedSet = nil
+            }
+        }
+        .sheet(item: $lookFolders, onDismiss: chooseNextLook) {
+            UnifyLookSheet(folders: $0.urls, library: model, set: $0.set, part: $0.part) {
+                choosesLookNext = true
+                lookFolders = nil
+            }
+        }
         .task { await model.refresh() }
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
             Task { await model.refresh() }
@@ -298,9 +319,9 @@ struct StudioLibraryView: View {
                 Button { openedSet = nil } label: { Label("All Sets", systemImage: "chevron.backward") }
                 Text(verbatim: set.name).font(.title3.weight(.semibold))
                 Spacer()
-                Button("Apply Icons…") { select(.unifiedLook(set, .everything)) }
+                Button("Use This Set…") { usedSet = set }
                     .buttonStyle(.borderedProminent)
-                    .help("Give a whole folder the icons of this set")
+                    .help("Set its wallpaper and put its icons on your folders and files")
             }
             .padding(.horizontal, 18)
             .padding(.bottom, 10)
@@ -362,7 +383,7 @@ struct StudioLibraryView: View {
                 Button(look.part == .folders ? "Apply to Folders…" : "Apply to Files…") {
                     let set = (source == .sets ? openedSet : nil)
                         ?? StudioSet(look.style, folders: look.style, files: look.style, wallpapers: [])
-                    select(.unifiedLook(set, look.part))
+                    chooseFolders(for: set, look.part)
                 }
                 .help("Use only these icons, without the rest of the set")
             }
@@ -410,7 +431,7 @@ struct StudioLibraryView: View {
     private var selectsItems: Bool {
         switch selecting {
         case .items, .separateItems: true
-        case .libraryFolder, .unifiedLook: false
+        case .libraryFolder: false
         }
     }
 
@@ -421,6 +442,18 @@ struct StudioLibraryView: View {
     private func select(_ selection: Selection) {
         selecting = selection
         showingImporter = true
+    }
+
+    private func chooseFolders(for set: StudioSet, _ part: LookPart) {
+        look = (set, part)
+        lookStart = nil
+        choosingLook = true
+    }
+
+    private func chooseNextLook() {
+        guard choosesLookNext else { return }
+        choosesLookNext = false
+        choosingLook = true
     }
 
     private func putIcon(_ image: LibraryImage, on selection: Result<[URL], any Error>) {

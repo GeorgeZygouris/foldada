@@ -2329,26 +2329,6 @@
         }
       }
     },
-    "Apply Icons…" : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Εφαρμογή εικονιδίων…"
-          }
-        }
-      }
-    },
-    "Give a whole folder the icons of this set" : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Δώστε σε έναν ολόκληρο φάκελο τα εικονίδια αυτού του σετ"
-          }
-        }
-      }
-    },
     "Set" : {
       "localizations" : {
         "el" : {
@@ -3019,6 +2999,156 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$lld από %2$lld"
+          }
+        }
+      }
+    },
+    "Use “%@”" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρήση του «%@»"
+          }
+        }
+      }
+    },
+    "1. Wallpaper" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Ταπετσαρία"
+          }
+        }
+      }
+    },
+    "Choose one for your desktop." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαλέξτε μία για την επιφάνεια εργασίας σας."
+          }
+        }
+      }
+    },
+    "2. Icons" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Εικονίδια"
+          }
+        }
+      }
+    },
+    "Choose where your folders and files are. Everything inside gets a new icon, and you see the list before anything changes." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαλέξτε πού βρίσκονται οι φάκελοι και τα αρχεία σας. Όσα είναι μέσα παίρνουν νέο εικονίδιο, και βλέπετε τη λίστα πριν αλλάξει κάτι."
+          }
+        }
+      }
+    },
+    "Another Folder…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Άλλος φάκελος…"
+          }
+        }
+      }
+    },
+    "Use This Folder" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρήση αυτού του φακέλου"
+          }
+        }
+      }
+    },
+    "Choose a folder that already has folders or files in it. Their icons change, not the icon of the folder itself." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διαλέξτε έναν φάκελο που έχει ήδη μέσα φακέλους ή αρχεία. Αλλάζουν τα δικά τους εικονίδια, όχι του ίδιου του φακέλου."
+          }
+        }
+      }
+    },
+    "Nothing is ticked. Tick a kind below to change its icons." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν έχει επιλεγεί τίποτα. Επιλέξτε ένα είδος παρακάτω για να αλλάξουν τα εικονίδιά του."
+          }
+        }
+      }
+    },
+    "This folder is empty" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αυτός ο φάκελος είναι άδειος"
+          }
+        }
+      }
+    },
+    "Foldada changes the icons of the things inside a folder. Choose one that already has folders or files in it, such as your Desktop or Documents." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Foldada αλλάζει τα εικονίδια όσων βρίσκονται μέσα σε έναν φάκελο. Διαλέξτε έναν που έχει ήδη φακέλους ή αρχεία, όπως το Γραφείο ή τα Έγγραφα."
+          }
+        }
+      }
+    },
+    "Everything in it keeps its icon for the reasons below. Choose another folder to go on." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όλα όσα έχει μέσα κρατούν το εικονίδιό τους για τους παρακάτω λόγους. Διαλέξτε άλλον φάκελο για να συνεχίσετε."
+          }
+        }
+      }
+    },
+    "Choose Another Folder…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλογή άλλου φακέλου…"
+          }
+        }
+      }
+    },
+    "Use This Set…" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρήση του σετ…"
+          }
+        }
+      }
+    },
+    "Set its wallpaper and put its icons on your folders and files" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βάλτε την ταπετσαρία του και τα εικονίδιά του στους φακέλους και τα αρχεία σας"
           }
         }
       }

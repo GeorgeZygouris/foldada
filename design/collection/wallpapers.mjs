@@ -7,6 +7,7 @@ const defs=`<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbule
 <filter id="blotch" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .008" numOctaves="4" seed="21"/><feColorMatrix type="matrix" values="0 0 0 0 .3 0 0 0 0 .18 0 0 0 0 .08 1.4 0 0 0 -.62"/></filter>
 <filter id="torn" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="4" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="16"/></filter>
 <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".35" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter>
+<filter id="edge" filterUnits="userSpaceOnUse" x="-2000" y="-2000" width="5000" height="5000"><feDropShadow dx="3" dy="7" stdDeviation="7" flood-opacity=".38"/></filter>
 <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="3" dy="7" stdDeviation="7" flood-opacity=".38"/></filter>
 <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#1a0d05" stop-opacity=".5"/></radialGradient>`
 const tex=(b=.55)=>`<rect width="${W}" height="${H}" filter="url(#blotch)" opacity="${b}"/><rect width="${W}" height="${H}" filter="url(#paper)" opacity=".5"/><rect width="${W}" height="${H}" fill="url(#vig)"/>`

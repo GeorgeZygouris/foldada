@@ -4,6 +4,7 @@ import SwiftUI
 struct UnifyLookSheet: View {
     let folders: [URL]
     let library: LibraryModel
+    let chooseAnotherFolder: () -> Void
 
     @Environment(\.dismiss) private var dismiss
     @State private var includesSubfolders = false
@@ -35,8 +36,9 @@ struct UnifyLookSheet: View {
     @State private var failures: [String] = []
     @State private var error: String?
 
-    init(folders: [URL], library: LibraryModel, set: StudioSet, part: LookPart) {
+    init(folders: [URL], library: LibraryModel, set: StudioSet, part: LookPart, chooseAnotherFolder: @escaping () -> Void) {
         self.folders = folders
+        self.chooseAnotherFolder = chooseAnotherFolder
         self.library = library
         _set = State(initialValue: BuiltInCollection.sets.contains(set) ? set : nil)
         _folderStyle = State(initialValue: set.folderStyle)
@@ -123,11 +125,28 @@ struct UnifyLookSheet: View {
         if scanning {
             ProgressView().controlSize(.small)
         } else if categories.isEmpty {
-            Text("No items to change in this folder.").foregroundStyle(.secondary)
+            nothingToChange
         } else {
+            if ready.isEmpty {
+                Label("Nothing is ticked. Tick a kind below to change its icons.", systemImage: "info.circle")
+            }
             ForEach(categories, content: row)
         }
         if !scanning { skipped }
+    }
+
+    /// Explains an empty list and offers the way out of it.
+    private var nothingToChange: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(customized + unsupported + repositories == 0 ? "This folder is empty" : "No items to change in this folder.")
+                .font(.headline)
+            Text(customized + unsupported + repositories == 0
+                ? "Foldada changes the icons of the things inside a folder. Choose one that already has folders or files in it, such as your Desktop or Documents."
+                : "Everything in it keeps its icon for the reasons below. Choose another folder to go on.")
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            Button("Choose Another Folder…", action: chooseAnotherFolder)
+        }
     }
 
     private func stylePicker(_ title: LocalizedStringKey, style: Binding<String>) -> some View {

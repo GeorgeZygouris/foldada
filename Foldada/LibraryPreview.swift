@@ -19,6 +19,8 @@ struct LibraryPreview: View {
     let model: LibraryModel
     let open: (URL, StudioDesign) -> Void
     let putOnItems: (LibraryImage) -> Void
+    /// Offered while the image is viewed as part of a set.
+    let useSet: (() -> Void)?
     let close: () -> Void
 
     @Environment(\.displayScale) private var displayScale
@@ -28,6 +30,7 @@ struct LibraryPreview: View {
     @State private var failed = false
     /// The point of the image that stays in view while it is enlarged.
     @State private var zoomPoint: UnitPoint?
+    @State private var settingWallpaper = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -38,6 +41,12 @@ struct LibraryPreview: View {
             GeometryReader { stage(in: $0.size) }
                 .overlay(alignment: .leading) { arrow("Previous Design", systemImage: "chevron.left", step: -1) }
                 .overlay(alignment: .trailing) { arrow("Next Design", systemImage: "chevron.right", step: 1) }
+            if useSet != nil || loaded?.design == .wallpaper {
+                Divider()
+                actions
+                    .padding(.horizontal, 18)
+                    .padding(.vertical, 10)
+            }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .focusable()
@@ -85,8 +94,21 @@ struct LibraryPreview: View {
                         .buttonStyle(.borderedProminent)
                 } else {
                     Button("Open in Wallpaper Studio") { open(item.image.url, .wallpaper) }
-                        .buttonStyle(.borderedProminent)
                 }
+            }
+        }
+    }
+
+    private var actions: some View {
+        HStack(spacing: 12) {
+            if loaded?.design == .wallpaper {
+                WallpaperControls(image: item.image, working: $settingWallpaper)
+            }
+            Spacer()
+            if let useSet {
+                Button("Use This Set…", action: useSet)
+                    .help("Set its wallpaper and put its icons on your folders and files")
+                    .disabled(settingWallpaper)
             }
         }
     }

@@ -110,7 +110,7 @@ private extension StudioDesign {
     var exportFormats: [StudioImageFormat] { self == .icon ? [.png, .icns] : [.png] }
 }
 
-private extension StudioDisplay {
+extension StudioDisplay {
     @MainActor static var current: StudioDisplay? {
         guard let screen = NSScreen.main else { return nil }
         let scale = screen.backingScaleFactor

@@ -13,7 +13,7 @@ const big=(c)=>`<rect x="-2000" y="-2000" width="5000" height="5000" fill="${c}"
 const tint=(d,c,g='url(#ball)',x='')=>cutout(d,g,x)+`<path d="${d}" fill="${c}" style="mix-blend-mode:multiply"/>`
 const g=(x,y,k,b,r=0)=>`<g transform="translate(${x},${y}) rotate(${r}) scale(${k})">${b}</g>`
 const line=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`
-const edged=(d,c,w)=>`<g filter="url(#shadow)">${line(d,'#f8f1df',w+13)}</g>`+line(d,c,w)
+const edged=(d,c,w)=>`<g filter="url(#edge)">${line(d,'#f8f1df',w+13)}</g>`+line(d,c,w)
 const eyeD=(x,y,a,b)=>`M${x-a},${y}Q${x},${y-b*2} ${x+a},${y}Q${x},${y+b*2} ${x-a},${y}Z`
 const eye=(x,y,a,c='#3f6f8c')=>pap(eyeD(x,y,a,a*.48),full('#fbf6e8')+`<circle cx="${x}" cy="${y}" r="${a*.4}" fill="${c}"/><circle cx="${x}" cy="${y}" r="${a*.19}" fill="${Kk}"/><circle cx="${x-a*.13}" cy="${y-a*.15}" r="${a*.08}" fill="#fff"/><path d="${eyeD(x,y,a,a*.48)}" fill="none" stroke="${Kk}" stroke-width="${a*.09}"/>`,{w:7})
 const ringA=(x,y,k,c,w=9)=>`<g transform="translate(${x},${y}) scale(${k})" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" filter="url(#ink)"><circle r="36"/><path d="M-27,40L2,-48L29,40M-46,13L48,6"/></g>`
